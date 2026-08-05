@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hilfran Adjibi — Data Analyst</title>
+<meta name="description" content="Data Analyst — SQL, Power BI, Python. Spécialiste churn, segmentation marketing et automatisation de reporting. 3 ans d'expérience télécom & études." />
+<style>
+  :root{
+    --navy:#16263f;
+    --navy2:#1f3864;
+    --blue:#2e75b6;
+    --blue-soft:#e7eef9;
+    --ink:#1c2430;
+    --muted:#5b6675;
+    --line:#e3e8ef;
+    --bg:#ffffff;
+    --bg-soft:#f5f7fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 30px rgba(22,38,63,.08);
+    --max:1080px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  section{padding:72px 0}
+  .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:10px}
+  h2.title{font-size:30px;color:var(--navy2);margin-bottom:8px;letter-spacing:-.01em}
+  .lead{color:var(--muted);max-width:680px;margin-bottom:36px}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:800;color:var(--navy2);letter-spacing:-.01em}
+  .brand span{color:var(--blue)}
+  .nav-links{display:flex;gap:26px}
+  .nav-links a{font-size:14.5px;color:var(--muted);font-weight:600;transition:color .2s}
+  .nav-links a:hover{color:var(--blue)}
+  @media(max-width:720px){.nav-links{display:none}}
+
+  /* HERO */
+  .hero{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 55%,#274a73 100%);color:#fff;padding:84px 0 96px;position:relative;overflow:hidden}
+  .hero:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 320px at 88% 6%,rgba(46,117,182,.45),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero .role{display:inline-block;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:6px 14px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.03em;margin-bottom:22px}
+  .hero h1{font-size:50px;line-height:1.05;letter-spacing:-.02em;margin-bottom:16px}
+  @media(max-width:720px){.hero h1{font-size:36px}}
+  .hero .sub{font-size:19px;color:#cdd9ec;max-width:640px;margin-bottom:14px}
+  .hero .stack{font-size:15px;color:#9fb4d4;font-weight:600;letter-spacing:.02em;margin-bottom:30px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:12px;font-weight:700;font-size:15px;transition:transform .15s,box-shadow .2s}
+  .btn:hover{transform:translateY(-2px)}
+  .btn-primary{background:#fff;color:var(--navy2);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+  .btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.4)}
+  .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:54px;max-width:760px}
+  @media(max-width:720px){.hero-stats{grid-template-columns:repeat(2,1fr)}}
+  .hstat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px}
+  .hstat b{display:block;font-size:26px;color:#fff;letter-spacing:-.01em}
+  .hstat span{font-size:13px;color:#aebfd9}
+
+  /* ABOUT */
+  .about-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:48px;align-items:start}
+  @media(max-width:820px){.about-grid{grid-template-columns:1fr;gap:32px}}
+  .about p{color:#33404f;margin-bottom:16px}
+  .facts{background:var(--bg-soft);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .facts h4{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--blue);margin-bottom:14px}
+  .facts li{list-style:none;display:flex;gap:10px;padding:9px 0;border-bottom:1px dashed var(--line);font-size:14.5px;color:#33404f}
+  .facts li:last-child{border-bottom:none}
+  .facts li b{color:var(--navy2);min-width:96px;display:inline-block}
+
+  /* SKILLS */
+  #skills{background:var(--bg-soft);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  @media(max-width:820px){.skill-grid{grid-template-columns:repeat(2,1fr)}}
+  @media(max-width:480px){.skill-grid{grid-template-columns:1fr}}
+  .skill-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+  .skill-card h4{color:var(--navy2);font-size:16px;margin-bottom:12px}
+  .tag{display:inline-block;background:var(--blue-soft);color:var(--navy2);font-size:13px;font-weight:600;padding:5px 11px;border-radius:8px;margin:0 6px 6px 0}
+
+  /* EXPERIENCE timeline */
+  .tl{position:relative;margin-left:6px;padding-left:30px;border-left:2px solid var(--line)}
+  .tl-item{position:relative;padding:0 0 34px 6px}
+  .tl-item:last-child{padding-bottom:0}
+  .tl-item:before{content:"";position:absolute;left:-39px;top:4px;width:14px;height:14px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--blue-soft)}
+  .tl-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:baseline}
+  .tl-role{font-size:18px;font-weight:700;color:var(--navy2)}
+  .tl-co{color:var(--blue);font-weight:600}
+  .tl-date{font-size:13.5px;color:var(--muted);font-weight:600;white-space:nowrap}
+  .tl-item ul{margin:10px 0 0 18px;color:#33404f}
+  .tl-item li{margin-bottom:5px}
+  .tl-item li b{color:var(--navy2)}
+
+  /* PROJECTS */
+  #projects{background:var(--bg-soft);border-top:1px solid var(--line)}
+  .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  @media(max-width:820px){.proj-grid{grid-template-columns:1fr}}
+  .proj{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s,box-shadow .2s}
+  .proj:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(22,38,63,.13)}
+  .badge{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+  .badge.done{background:#e3f3e8;color:#1d7a3e}
+  .badge.soon{background:#fdeede;color:#b9701b}
+  .proj h4{color:var(--navy2);font-size:18px;margin-bottom:8px}
+  .proj p{font-size:14.5px;color:#46505f;margin-bottom:14px;flex-grow:1}
+  .proj .stk{font-size:12.5px;color:var(--blue);font-weight:700;letter-spacing:.02em}
+
+  /* CONTACT */
+  .contact{background:linear-gradient(160deg,var(--navy) 0%,var(--navy2) 100%);color:#fff;text-align:center}
+  .contact h2{font-size:32px;margin-bottom:10px}
+  .contact p{color:#c7d4e8;max-width:520px;margin:0 auto 28px}
+  .clinks{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  footer{background:var(--navy);color:#8ea3c4;text-align:center;padding:26px 0;font-size:13.5px}
+
+  .note{font-size:12.5px;color:var(--muted);font-style:italic;margin-top:8px}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <div class="brand">Hilfran <span>Adjibi</span></div>
+    <nav class="nav-links">
+      <a href="#about">Profil</a>
+      <a href="#skills">Compétences</a>
+      <a href="#experience">Expérience</a>
+      <a href="#projects">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" style="padding-top:84px">
+  <div class="wrap">
+    <span class="role">Disponible — recherche CDI Data Analyst</span>
+    <h1>Transformer la donnée<br/>en décisions business.</h1>
+    <p class="sub">Data Analyst avec 3 ans d'expérience en télécom et études. Spécialisé en analyse marketing, churn et automatisation de reporting.</p>
+    <p class="stack">SQL · Python · Power BI · Tableau · Segmentation &amp; Modélisation</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="#projects">Voir mes projets →</a>
+      <a class="btn btn-ghost" href="#contact">Me contacter</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hstat"><b>3 ans</b><span>d'expérience data</span></div>
+      <div class="hstat"><b>−6 %</b><span>de churn client</span></div>
+      <div class="hstat"><b>15</b><span>dashboards Power BI</span></div>
+      <div class="hstat"><b>2 M+</b><span>de lignes analysées</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="eyebrow">Profil</div>
+    <h2 class="title">À propos</h2>
+    <div class="about-grid">
+      <div class="about">
+        <p>Data Analyst à double culture <b>statistique et business</b>, je combine une formation d'ingénieur statisticien-économiste, un Master Big Data, et une expérience terrain de trois ans dans le secteur télécom et les études.</p>
+        <p>Mon point fort : faire parler des bases de données volumineuses pour <b>réduire le churn, segmenter les clients et automatiser le reporting</b> — puis traduire ces analyses en recommandations actionnables pour les équipes marketing et direction.</p>
+        <p>Je recherche aujourd'hui un <b>CDI Data Analyst</b>, idéalement au sein d'un grand groupe ou d'un cabinet de conseil data, en Île-de-France.</p>
+      </div>
+      <div class="facts">
+        <h4>En bref</h4>
+        <ul>
+          <li><b>Poste visé</b> Data Analyst</li>
+          <li><b>Localisation</b> Cergy, Île-de-France</li>
+          <li><b>Disponibilité</b> Immédiate</li>
+          <li><b>Langues</b> Français (natif), Anglais B2</li>
+          <li><b>Atouts</b> Churn · RFM · BI · Reporting</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="wrap">
+    <div class="eyebrow">Compétences</div>
+    <h2 class="title">Stack technique</h2>
+    <p class="lead">Les outils que j'utilise au quotidien pour collecter, transformer, modéliser et restituer la donnée.</p>
+    <div class="skill-grid">
+      <div class="skill-card">
+        <h4>Langages</h4>
+        <span class="tag">SQL (avancé)</span><span class="tag">Python</span><span class="tag">pandas</span><span class="tag">numpy</span>
+      </div>
+      <div class="skill-card">
+        <h4>Business Intelligence</h4>
+        <span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Tableau</span><span class="tag">Dashboards</span>
+      </div>
+      <div class="skill-card">
+        <h4>Analyse &amp; Modélisation</h4>
+        <span class="tag">Statistiques</span><span class="tag">Segmentation RFM</span><span class="tag">Modélisation</span><span class="tag">Churn</span>
+      </div>
+      <div class="skill-card">
+        <h4>Outils &amp; Méthodes</h4>
+        <span class="tag">Excel avancé</span><span class="tag">Data storytelling</span><span class="tag">Automatisation reporting</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="eyebrow">Parcours</div>
+    <h2 class="title">Expériences professionnelles</h2>
+    <p class="lead">Trois ans d'analyse appliquée, du télécom aux études de marché, avec un fil rouge : des résultats mesurables.</p>
+    <div class="tl">
+
+      <div class="tl-item">
+        <div class="tl-head">
+          <span><span class="tl-role">Data Analyst (stage)</span> — <span class="tl-co">Seedext</span></span>
+          <span class="tl-date">2026 — en cours</span>
+        </div>
+        <ul>
+          <li>Analyse de données et contribution aux problématiques data produit de l'entreprise.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-head">
+          <span><span class="tl-role">Data Analyst Freelance</span> — <span class="tl-co">Cergy, France</span></span>
+          <span class="tl-date">Juin 2025 — 2026</span>
+        </div>
+        <ul>
+          <li>Analyse de bases clients (<b>50 000+ lignes</b>) avec SQL et Python.</li>
+          <li>Nettoyage, transformation et structuration des données (pandas, requêtes SQL avancées).</li>
+          <li><b>Automatisation du reporting mensuel.</b></li>
+          <li>Segmentation clients via méthode <b>RFM</b> pour cibler les segments à fort potentiel.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-head">
+          <span><span class="tl-role">Data Analyst</span> — <span class="tl-co">MTN (Cotonou)</span></span>
+          <span class="tl-date">Mars 2023 — Août 2024</span>
+        </div>
+        <ul>
+          <li>Analyse de <b>2 M+ lignes</b> de données transactionnelles pour identifier les tendances clients.</li>
+          <li>Identification d'une <b>baisse de 6 % du churn</b> client, avec recommandations marketing.</li>
+          <li>Conception de <b>15 dashboards Power BI</b> utilisés par 4 équipes marketing.</li>
+          <li>Analyses concurrentielles et études d'impact à l'appui des décisions.</li>
+        </ul>
+      </div>
+
+      <div class="tl-item">
+        <div class="tl-head">
+          <span><span class="tl-role">Chargé d'études / Data</span> — <span class="tl-co">Rakhem Comeli Group</span></span>
+          <span class="tl-date">Oct. 2021 — Mars 2023</span>
+        </div>
+        <ul>
+          <li>Pilotage d'études pour des instituts (Ipsos, BVA, Ifop, OpinionWay).</li>
+          <li>Traitement et analyse de données quantitatives (enquêtes, sondages), scripting CAWI.</li>
+          <li>Analyses BI &amp; macroéconomiques (IPC), rédaction de rapports de synthèse et storytelling data.</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="eyebrow">Réalisations</div>
+    <h2 class="title">Projets data</h2>
+    <p class="lead">Une sélection de réalisations marquantes et de projets en cours de publication. Le code et les visuels seront disponibles sur GitHub.</p>
+    <div class="proj-grid">
+
+      <div class="proj">
+        <span class="badge done">Réalisé · MTN</span>
+        <h4>Réduction du churn client</h4>
+        <p>Analyse de 2 M+ lignes transactionnelles pour identifier les signaux de départ et orienter les actions de rétention — <b>−6 % de churn</b>.</p>
+        <span class="stk">SQL · Python · Power BI</span>
+      </div>
+
+      <div class="proj">
+        <span class="badge done">Réalisé · Freelance</span>
+        <h4>Segmentation client RFM</h4>
+        <p>Scoring Récence-Fréquence-Montant pour isoler les segments à fort potentiel et prioriser les actions marketing.</p>
+        <span class="stk">SQL · Python · RFM</span>
+      </div>
+
+      <div class="proj">
+        <span class="badge done">Réalisé · MTN</span>
+        <h4>Suite de 15 dashboards BI</h4>
+        <p>Conception et déploiement de tableaux de bord Power BI (DAX) adoptés par 4 équipes marketing pour le suivi des KPI.</p>
+        <span class="stk">Power BI · DAX</span>
+      </div>
+
+      <div class="proj">
+        <span class="badge soon">À venir</span>
+        <h4>Prédiction du churn télécom</h4>
+        <p>Modèle de machine learning identifiant les clients à risque et les variables explicatives, avec recommandations chiffrées.</p>
+        <span class="stk">Python · scikit-learn</span>
+      </div>
+
+      <div class="proj">
+        <span class="badge soon">À venir</span>
+        <h4>Couverture mobile en France</h4>
+        <p>Exploitation de l'open data ARCEP pour cartographier l'évolution 4G/5G et les disparités territoriales.</p>
+        <span class="stk">Python · Power BI · Cartographie</span>
+      </div>
+
+      <div class="proj">
+        <span class="badge soon">À venir</span>
+        <h4>Inflation &amp; pouvoir d'achat</h4>
+        <p>Décomposition de l'inflation par poste de dépense à partir des données INSEE (IPC) — analyse visuelle de séries temporelles.</p>
+        <span class="stk">Python · INSEE · Data viz</span>
+      </div>
+
+    </div>
+    <p class="note">Projets « à venir » publiés progressivement — reviens régulièrement pour suivre les nouvelles études.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Travaillons ensemble</h2>
+    <p>Disponible immédiatement pour un poste de Data Analyst en CDI. N'hésitez pas à me contacter.</p>
+    <div class="clinks">
+      <a class="btn btn-primary" href="mailto:hilfran.adjibi@gmail.com">✉ hilfran.adjibi@gmail.com</a>
+      <a class="btn btn-ghost" href="tel:+33613453312">☎ 06 13 45 33 12</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/" target="_blank" rel="noopener">in · LinkedIn</a>
+      <a class="btn btn-ghost" href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © <span id="yr"></span> Hilfran Adjibi — Data Analyst · Cergy, Île-de-France
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
