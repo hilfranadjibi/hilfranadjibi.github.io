@@ -1,4 +1,4 @@
 User-Agent: *
 Allow: /
 
-Sitemap: https://TODO-your-domain.example/sitemap.xml
+Sitemap: https://hilfranadjibi.github.io/sitemap.xml
