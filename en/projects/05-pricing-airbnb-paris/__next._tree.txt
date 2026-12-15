@@ -4,4 +4,4 @@
 3:[["children",{"s":{"n":"slug","t":"d","k":"05-pricing-airbnb-paris","s":[]},"h":131168,"c":"$Q4"}]]
 2:[["children",{"s":"projects","h":262208,"c":"$Q3"}]]
 1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":393264,"c":"$Q2"}]]
-0:{"b":"J9RK_u0t2K2l3OGltW6jP","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"ch7pLVt-xfQwhbjV_Y_rh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
