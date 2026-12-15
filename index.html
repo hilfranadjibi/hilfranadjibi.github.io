@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Portfolio</title>
-  <meta http-equiv="refresh" content="0; url=/en/">
-  <link rel="canonical" href="/en/">
+  <title>Hilfran Adjibi | Data Analyst</title>
+  <noscript><meta http-equiv="refresh" content="0; url=/en/"></noscript>
   <script>
-    // Redirection selon la langue du navigateur (français -> /fr/, sinon /en/).
-    var l = (navigator.language || "en").toLowerCase();
-    location.replace(l.indexOf("fr") === 0 ? "/fr/" : "/en/");
+    // Redirection selon la langue du navigateur : français -> /fr/, sinon /en/.
+    var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"]);
+    var fr = String(langs[0] || "en").toLowerCase().indexOf("fr") === 0;
+    location.replace(fr ? "/fr/" : "/en/");
   </script>
 </head>
 <body><p><a href="/en/">English</a> · <a href="/fr/">Français</a></p></body>
