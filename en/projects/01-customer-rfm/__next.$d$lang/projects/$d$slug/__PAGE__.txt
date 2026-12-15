@@ -1,0 +1,119 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/1kit82--uos3l.js"
+e:"/_next/static/chunks/3skwap09639q7.js"
+f:I[22016,["$d","$e"],""]
+1b:"ViewportBoundary"
+1c:I[97367,["$4"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$4"],"$1d"]
+1f:"$Sreact.suspense"
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16","children":[["$","$Lf",null,{"href":"/en/projects/","className":"focus-ring text-sm text-muted hover:text-ink","children":["← ","All projects"]}],["$","p",null,{"className":"mt-8 text-xs font-medium uppercase tracking-wide text-accent","children":"Marketing & Customer Analytics"}],["$","h1",null,{"className":"mt-3 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl","children":"Customer Analytics & RFM Segmentation"}],["$","p",null,{"className":"mt-5 text-lg leading-relaxed text-ink/80","children":"Which customers really drive revenue, and do the segments hold up over time? RFM segmentation, K-Means and a time-based backtest on 1 million real retail transactions."}],["$","div",null,{"className":"mt-5 flex flex-wrap gap-2 text-xs","children":[["$","span",null,{"className":"rounded-full px-2.5 py-1 font-medium bg-accent/10 text-accent","children":"Published"}],["$","span",null,{"className":"rounded-full border border-line px-2.5 py-1 text-muted","children":"Real data"}]]}],["$","section",null,{"aria-label":"Key figures","className":"mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4","children":[["$","div","customers analysed (1,067,371 raw lines)",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"5,852"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"customers analysed (1,067,371 raw lines)"}]]}],["$","div","of revenue from the 17 % of customers called Champions",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"65 %"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"of revenue from the 17 % of customers called Champions"}]]}],["$","div","re-purchase rate, Champions vs Lost (out-of-time test)",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"93 % vs 20 %"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"re-purchase rate, Champions vs Lost (out-of-time test)"}]]}],["$","div","of customers bought only once",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"27.6 %"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"of customers bought only once"}]]}]]}],["$","section",null,{"className":"mt-10 grid gap-8 rounded-lg bg-soft p-6 sm:grid-cols-2","children":[["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Data source"}],["$","p",null,{"className":"text-sm","children":["$","a",null,{"href":"https://archive.ics.uci.edu/dataset/502/online+retail+ii","target":"_blank","rel":"noopener noreferrer","className":"font-medium text-accent underline underline-offset-4","children":"Online Retail II — D. Chen (2012), UCI Machine Learning Repository"}]}],["$","p",null,{"className":"mt-2 text-sm text-muted","children":["License"," : ","CC BY 4.0 (checked on the dataset page)"]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Tools"}],["$","ul",null,{"className":"flex flex-wrap gap-2","children":[["$","li","Python",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"Python"}],["$","li","pandas",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"pandas"}],"$L10","$L11","$L12"]}]]}]]}],false,"$L13","$L14","$L15","$L16","$L17"]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"01-customer-rfm","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"projects","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"en","s":[]},"h":393264,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Customer Analytics & RFM Segmentation | Hilfran Adjibi"}],["$","meta","1",{"name":"description","content":"Which customers really drive revenue, and do the segments hold up over time? RFM segmentation, K-Means and a time-based backtest on 1 million real retail transactions."}],["$","link","2",{"rel":"canonical","href":"https://todo-your-domain.example/en/projects/01-customer-rfm/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://todo-your-domain.example/en/projects/01-customer-rfm/"}],["$","link","4",{"rel":"alternate","hrefLang":"fr","href":"https://todo-your-domain.example/fr/projects/01-customer-rfm/"}],["$","meta","5",{"property":"og:title","content":"Hilfran Adjibi | Turning Data into Business Decisions."}],["$","meta","6",{"property":"og:description","content":"Data Analyst portfolio: business analytics, data science and BI projects built on documented datasets, with reproducible code."}],["$","meta","7",{"property":"og:locale","content":"en_GB"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Hilfran Adjibi | Turning Data into Business Decisions."}],["$","meta","11",{"name":"twitter:description","content":"Data Analyst portfolio: business analytics, data science and BI projects built on documented datasets, with reproducible code."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@20","v":null,"s":"$9"}},"u":"$@21","b":"HJyVenyhgKt8tbOCPQKjD"}
+22:I[93561,["$d","$e"],"default"]
+24:I[97367,["$4"],"OutletBoundary"]
+10:["$","li","scikit-learn",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"scikit-learn"}]
+11:["$","li","matplotlib",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"matplotlib"}]
+12:["$","li","Parquet",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"Parquet"}]
+13:["$","section",null,{"className":"mt-12","aria-label":"Interactive view","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Interactive view"}],["$","div",null,{"className":"space-y-6","children":[["$","$L22","Re-purchase rate by segment, Jun–Dec 2011 (segments frozen on 1 June 2011)",{"title":"Re-purchase rate by segment, Jun–Dec 2011 (segments frozen on 1 June 2011)","unit":" %","note":"4,908 customers. Hover or focus a bar for the segment's share of next-period revenue.","data":[{"label":"Champions","value":93.2,"detail":"877 customers · 68.0 % of next-period revenue"},{"label":"Loyal","value":74.9,"detail":"601 customers · 10.6 % of next-period revenue"},{"label":"Promising","value":63.2,"detail":"470 customers · 4.3 % of next-period revenue"},{"label":"New","value":51.3,"detail":"349 customers · 6.2 % of next-period revenue"},{"label":"Needs attention","value":42.7,"detail":"648 customers · 2.9 % of next-period revenue"},{"label":"At risk (big spenders)","value":43.5,"detail":"207 customers · 2.3 % of next-period revenue"},{"label":"Dormant","value":40.9,"detail":"636 customers · 3.6 % of next-period revenue"},{"label":"Lost","value":20.3,"detail":"1,120 customers · 2.1 % of next-period revenue"}]}],["$","$L22","Share of total revenue by RFM segment",{"title":"Share of total revenue by RFM segment","unit":" %","note":"Full period, 5,852 customers. Hover for the segment's share of the customer base.","data":[{"label":"Champions","value":65,"detail":"17.2 % of customers"},{"label":"Loyal","value":13.4,"detail":"12.5 % of customers"},{"label":"At risk (big spenders)","value":6.5,"detail":"4.2 % of customers"},{"label":"Promising","value":4.8,"detail":"11.6 % of customers"},{"label":"Dormant","value":4.3,"detail":"12.4 % of customers"},{"label":"Needs attention","value":3.1,"detail":"12.6 % of customers"},{"label":"Lost","value":2.2,"detail":"23.4 % of customers"},{"label":"New","value":0.6,"detail":"6.1 % of customers"}]}]]}]]}]
+23:T1436,<h2>Business problem</h2>
+<p>A UK online retailer of gifts and home goods sells largely to resellers. Sales management wants to know which customers carry revenue, how to segment them to decide whom to contact, win back or leave alone, whether the segments are <strong>reliable over time</strong>, and how many customers come back after a first purchase.</p>
+<h2>Data and quality audit</h2>
+<p>Real transactions from December 2009 to December 2011: 1,067,371 lines, 53,628 invoices, 5,942 identified customers, 43 countries. The raw file is not redistributed here; a script downloads it from the source.</p>
+<p>Every cleaning rule is logged with the number of lines removed and its impact in pounds:</p>
+<table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Lines removed</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Overlap between the two Excel sheets (1,088 invoices present twice)</td>
+<td>22,523</td>
+<td>£377,488</td>
+</tr>
+<tr>
+<td>Exact duplicates within an invoice</td>
+<td>11,814</td>
+<td>£54,780 (0.3 % of revenue)</td>
+</tr>
+<tr>
+<td>No customer identifier (kept aside, excluded from customer analysis)</td>
+<td>235,151</td>
+<td>£2,565,542</td>
+</tr>
+<tr>
+<td>Non-product codes (postage, adjustments, bank charges)</td>
+<td>3,662</td>
+<td>-£68,623</td>
+</tr>
+<tr>
+<td>Cancellations (kept apart for return rates)</td>
+<td>17,586</td>
+<td>-£709,953</td>
+</tr>
+<tr>
+<td>Quantity or price ≤ 0</td>
+<td>60</td>
+<td>£0</td>
+</tr>
+</tbody></table>
+<p>Analysis base: <strong>776,575 lines, 36,594 invoices, 5,852 customers, £17.07 M revenue</strong>.</p>
+<h2>Method</h2>
+<ul>
+<li><strong>RFM</strong>: recency (days since last purchase at 10 Dec 2011), frequency (distinct invoices), monetary value. Scores from 1 to 5 by quintile, then eight segments from explicit rules.</li>
+<li><strong>K-Means</strong> on standardised log-transformed R, F and M. The silhouette is higher at k = 2 (0.435) than at k = 4 (0.362); k = 4 was kept for business readability and this is stated as a limit.</li>
+<li><strong>Leakage-free backtest</strong>: segments are built only from data before 1 June 2011, then compared with actual behaviour from 1 June to 9 December 2011.</li>
+<li><strong>Cohorts</strong> by month of first purchase; retention is the share of a cohort active in month n (not cumulative), complete months only.</li>
+</ul>
+<h2>Results</h2>
+<ul>
+<li><strong>Concentration</strong>: 10 % of customers generate 63.9 % of revenue, 20 % generate 77.2 %, and the least active half only 6.5 %.</li>
+<li><strong>Champions</strong> (1,008 customers, 17.2 %) generate 65.0 % of revenue. The « Lost » segment is 23.4 % of customers for 2.2 % of revenue.</li>
+<li><strong>Out-of-time test</strong>: re-purchase rate between June and December 2011 is 93 % for Champions, 75 % Loyal, 63 % Promising, 51 % New, 43 % Needs attention, 44 % At risk, 41 % Dormant and 20 % Lost. Champions provide 68 % of next-period revenue.</li>
+<li><strong>Retention</strong>: on average 21 % of a cohort is active the month after the first purchase, 22 % at month 3 and 20 % at month 12. The December 2009 cohort is much more loyal (38 % at month 12).</li>
+<li><strong>K-Means</strong> clusters are very stable (ARI ≥ 0.999 across four seeds) and only partly overlap the RFM segments (ARI 0.47): the two methods do not say exactly the same thing.</li>
+</ul>
+<h2>Recommendations</h2>
+<ol>
+<li><strong>Protect the Champions</strong> with dedicated account follow-up and an alert when a Champion misses their usual reorder rhythm. 7 % of them did not buy again in the test period.</li>
+<li><strong>Reactivate the « At risk (big spenders) »</strong>: 247 customers, £1.1 M of historical revenue, and 44 % still re-purchased. A direct call is justified.</li>
+<li><strong>Convert the second purchase</strong>: more than one customer in four buys only once. A targeted offer between first and second order is the most accessible lever.</li>
+<li><strong>Do not invest in the « Lost »</strong>: 20 % re-purchase and 2 % of future revenue. A low-cost automated email is enough.</li>
+<li><strong>Measure before scaling</strong>: these are targeting priorities, not proven effects. A controlled test should validate them (see the A/B testing project).</li>
+</ol>
+<h2>Limits</h2>
+<ul>
+<li>Value is <strong>revenue, not margin</strong>: no cost data is available.</li>
+<li>Many customers are resellers, and activity is strongly seasonal at year end: recency rules are sensitive to the reference date.</li>
+<li>22 % of lines have no customer identifier (£2.57 M): results cover identified customers only.</li>
+<li>Segment thresholds (quintiles and rules) are a modelling choice. They are documented but arbitrary.</li>
+<li>Two years of history only. A single backtest cut-off was tested, so stability on other dates is not demonstrated, and the segment hierarchy is not perfectly monotonic (New 51 % vs Needs attention 43 %).</li>
+<li>These are observed correlations. No causal relationship is claimed.</li>
+</ul>
+<h2>Reference</h2>
+<p>Chen, D. (2012). <em>Online Retail II</em> [Dataset]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5CG6D">https://doi.org/10.24432/C5CG6D</a></p>
+14:["$","div",null,{"className":"prose-project mt-12","dangerouslySetInnerHTML":{"__html":"$23"}}]
+15:["$","section",null,{"className":"mt-14","aria-label":"Visualizations","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Visualizations"}],["$","div",null,{"className":"space-y-10","children":[["$","figure","/projects/01-customer-rfm/01_concentration_ca.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/01_concentration_ca.png","alt":"Cumulative revenue share by customer share: 20 % of customers generate 77 % of revenue","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Revenue is highly concentrated: 10 % of customers make 63.9 % of revenue, the bottom half only 6.5 %."}]]}],["$","figure","/projects/01-customer-rfm/03_backtest_segments.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/03_backtest_segments.png","alt":"Re-purchase rate by RFM segment in the test period","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Out-of-time validation: segments computed before 1 June 2011, behaviour observed until 9 December 2011."}]]}],["$","figure","/projects/01-customer-rfm/04_cohortes_retention.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/04_cohortes_retention.png","alt":"Cohort retention heatmap by month of first purchase","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"About one customer in five is active in a given month after their first purchase (not cumulative)."}]]}],["$","figure","/projects/01-customer-rfm/05_clusters_kmeans.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/05_clusters_kmeans.png","alt":"K-Means clusters, share of customers and revenue","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"K-Means (k = 4) confirms that a small core carries activity: 19 % of customers, 72 % of revenue."}]]}]]}]]}]
+16:["$","section",null,{"className":"mt-14","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Downloads"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li","/downloads/01-customer-rfm/synthese_executive.md",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/synthese_executive.md","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Executive summary (Markdown)"}]}],["$","li","/downloads/01-customer-rfm/segments_rfm.csv",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/segments_rfm.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Segments table (CSV)"}]}],["$","li","/downloads/01-customer-rfm/backtest_segments.csv",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/backtest_segments.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Out-of-time backtest (CSV)"}]}],["$","li","/downloads/01-customer-rfm/journal_nettoyage.csv",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/journal_nettoyage.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Data cleaning log (CSV)"}]}]]}]]}]
+17:["$","section",null,{"className":"mt-14 border-t border-line pt-8","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Source code"}],["$","p",null,{"className":"text-sm text-muted","children":"GitHub repository: link coming soon"}]]}]
+18:["$","script","script-0",{"src":"/_next/static/chunks/3skwap09639q7.js","async":true}]
+19:["$","$L24",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@25"}]}]
+21:true
+9:300
+25:null
+9:C
+b:"$undefined"
+7:"$undefined"
+20:"$undefined"
+1a:"$undefined"

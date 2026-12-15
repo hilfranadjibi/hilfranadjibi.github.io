@@ -1,0 +1,120 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/1kit82--uos3l.js"
+e:"/_next/static/chunks/3skwap09639q7.js"
+f:I[22016,["$d","$e"],""]
+1c:"ViewportBoundary"
+1d:I[97367,["$4"],"$1c"]
+1e:"MetadataBoundary"
+1f:I[97367,["$4"],"$1e"]
+20:"$Sreact.suspense"
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16","children":[["$","$Lf",null,{"href":"/fr/projects/","className":"focus-ring text-sm text-muted hover:text-ink","children":["← ","Tous les projets"]}],["$","p",null,{"className":"mt-8 text-xs font-medium uppercase tracking-wide text-accent","children":"Marketing & Customer Analytics"}],["$","h1",null,{"className":"mt-3 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl","children":"Customer Analytics & segmentation RFM"}],["$","p",null,{"className":"mt-5 text-lg leading-relaxed text-ink/80","children":"Quels clients portent réellement le chiffre d'affaires, et les segments tiennent-ils dans le temps ? Segmentation RFM, K-Means et test sur données futures, sur 1 million de transactions réelles."}],["$","div",null,{"className":"mt-5 flex flex-wrap gap-2 text-xs","children":[["$","span",null,{"className":"rounded-full px-2.5 py-1 font-medium bg-accent/10 text-accent","children":"Publié"}],["$","span",null,{"className":"rounded-full border border-line px-2.5 py-1 text-muted","children":"Données réelles"}]]}],["$","section",null,{"aria-label":"Chiffres clés","className":"mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4","children":[["$","div","clients analysés (1 067 371 lignes brutes)",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"5 852"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"clients analysés (1 067 371 lignes brutes)"}]]}],["$","div","du CA portés par les 17 % de clients « Champions »",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"65 %"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"du CA portés par les 17 % de clients « Champions »"}]]}],["$","div","taux de rachat, Champions vs Perdus (test sur données futures)",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"93 % vs 20 %"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"taux de rachat, Champions vs Perdus (test sur données futures)"}]]}],["$","div","des clients n'ont acheté qu'une fois",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"27,6 %"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"des clients n'ont acheté qu'une fois"}]]}]]}],["$","section",null,{"className":"mt-10 grid gap-8 rounded-lg bg-soft p-6 sm:grid-cols-2","children":[["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Source des données"}],["$","p",null,{"className":"text-sm","children":["$","a",null,{"href":"https://archive.ics.uci.edu/dataset/502/online+retail+ii","target":"_blank","rel":"noopener noreferrer","className":"font-medium text-accent underline underline-offset-4","children":"Online Retail II — D. Chen (2012), UCI Machine Learning Repository"}]}],["$","p",null,{"className":"mt-2 text-sm text-muted","children":["Licence"," : ","CC BY 4.0 (vérifiée sur la page du jeu de données)"]}]]}],["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Outils"}],["$","ul",null,{"className":"flex flex-wrap gap-2","children":[["$","li","Python",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"Python"}],"$L10","$L11","$L12","$L13"]}]]}]]}],false,"$L14","$L15","$L16","$L17","$L18"]}],["$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"01-customer-rfm","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"projects","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":[]},"h":393264,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Customer Analytics & segmentation RFM | Hilfran Adjibi"}],["$","meta","1",{"name":"description","content":"Quels clients portent réellement le chiffre d'affaires, et les segments tiennent-ils dans le temps ? Segmentation RFM, K-Means et test sur données futures, sur 1 million de transactions réelles."}],["$","link","2",{"rel":"canonical","href":"https://todo-your-domain.example/fr/projects/01-customer-rfm/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://todo-your-domain.example/en/projects/01-customer-rfm/"}],["$","link","4",{"rel":"alternate","hrefLang":"fr","href":"https://todo-your-domain.example/fr/projects/01-customer-rfm/"}],["$","meta","5",{"property":"og:title","content":"Hilfran Adjibi | Transformer la donnée en décisions business."}],["$","meta","6",{"property":"og:description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}],["$","meta","7",{"property":"og:locale","content":"fr_FR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Hilfran Adjibi | Transformer la donnée en décisions business."}],["$","meta","11",{"name":"twitter:description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@21","v":null,"s":"$9"}},"u":"$@22","b":"HJyVenyhgKt8tbOCPQKjD"}
+23:I[93561,["$d","$e"],"default"]
+25:I[97367,["$4"],"OutletBoundary"]
+10:["$","li","pandas",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"pandas"}]
+11:["$","li","scikit-learn",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"scikit-learn"}]
+12:["$","li","matplotlib",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"matplotlib"}]
+13:["$","li","Parquet",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"Parquet"}]
+14:["$","section",null,{"className":"mt-12","aria-label":"Vue interactive","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Vue interactive"}],["$","div",null,{"className":"space-y-6","children":[["$","$L23","Taux de rachat par segment, juin-décembre 2011 (segments figés au 1er juin 2011)",{"title":"Taux de rachat par segment, juin-décembre 2011 (segments figés au 1er juin 2011)","unit":" %","note":"4 908 clients. Survolez ou sélectionnez une barre pour voir le poids du segment dans le CA de la période suivante.","data":[{"label":"Champions","value":93.2,"detail":"877 clients · 68,0 % du CA de la période suivante"},{"label":"Loyaux","value":74.9,"detail":"601 clients · 10,6 % du CA de la période suivante"},{"label":"Prometteurs","value":63.2,"detail":"470 clients · 4,3 % du CA de la période suivante"},{"label":"Nouveaux","value":51.3,"detail":"349 clients · 6,2 % du CA de la période suivante"},{"label":"À surveiller","value":42.7,"detail":"648 clients · 2,9 % du CA de la période suivante"},{"label":"À risque (gros clients)","value":43.5,"detail":"207 clients · 2,3 % du CA de la période suivante"},{"label":"Endormis","value":40.9,"detail":"636 clients · 3,6 % du CA de la période suivante"},{"label":"Perdus","value":20.3,"detail":"1 120 clients · 2,1 % du CA de la période suivante"}]}],["$","$L23","Part du CA total par segment RFM",{"title":"Part du CA total par segment RFM","unit":" %","note":"Période complète, 5 852 clients. Survolez pour voir le poids du segment dans la base clients.","data":[{"label":"Champions","value":65,"detail":"17,2 % des clients"},{"label":"Loyaux","value":13.4,"detail":"12,5 % des clients"},{"label":"À risque (gros clients)","value":6.5,"detail":"4,2 % des clients"},{"label":"Prometteurs","value":4.8,"detail":"11,6 % des clients"},{"label":"Endormis","value":4.3,"detail":"12,4 % des clients"},{"label":"À surveiller","value":3.1,"detail":"12,6 % des clients"},{"label":"Perdus","value":2.2,"detail":"23,4 % des clients"},{"label":"Nouveaux","value":0.6,"detail":"6,1 % des clients"}]}]]}]]}]
+24:T1633,<h2>Problématique métier</h2>
+<p>Un détaillant britannique de cadeaux et d&#39;articles de maison vend en grande partie à des revendeurs. La direction commerciale veut savoir quels clients portent le chiffre d&#39;affaires, comment les segmenter pour décider qui contacter, relancer ou laisser de côté, si les segments sont <strong>fiables dans le temps</strong>, et combien de clients reviennent après un premier achat.</p>
+<h2>Données et audit qualité</h2>
+<p>Transactions réelles de décembre 2009 à décembre 2011 : 1 067 371 lignes, 53 628 factures, 5 942 clients identifiés, 43 pays. Le fichier brut n&#39;est pas redistribué ici ; un script le télécharge à la source.</p>
+<p>Chaque règle de nettoyage est journalisée avec le nombre de lignes retirées et son impact en livres :</p>
+<table>
+<thead>
+<tr>
+<th>Règle</th>
+<th>Lignes retirées</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chevauchement des deux feuilles Excel (1 088 factures en double)</td>
+<td>22 523</td>
+<td>377 488 £</td>
+</tr>
+<tr>
+<td>Doublons exacts dans une facture</td>
+<td>11 814</td>
+<td>54 780 £ (0,3 % du CA)</td>
+</tr>
+<tr>
+<td>Sans identifiant client (conservées à part, exclues de l&#39;analyse client)</td>
+<td>235 151</td>
+<td>2 565 542 £</td>
+</tr>
+<tr>
+<td>Codes non produits (port, ajustements, frais bancaires)</td>
+<td>3 662</td>
+<td>-68 623 £</td>
+</tr>
+<tr>
+<td>Annulations (isolées pour le taux de retour)</td>
+<td>17 586</td>
+<td>-709 953 £</td>
+</tr>
+<tr>
+<td>Quantité ou prix ≤ 0</td>
+<td>60</td>
+<td>0 £</td>
+</tr>
+</tbody></table>
+<p>Base d&#39;analyse : <strong>776 575 lignes, 36 594 factures, 5 852 clients, 17,07 M£ de CA</strong>.</p>
+<h2>Méthode</h2>
+<ul>
+<li><strong>RFM</strong> : récence (jours depuis le dernier achat au 10/12/2011), fréquence (factures distinctes), montant. Notes de 1 à 5 par quintiles, puis huit segments par règles explicites.</li>
+<li><strong>K-Means</strong> sur R, F et M passés en logarithme et standardisés. Le silhouette est meilleur à k = 2 (0,435) qu&#39;à k = 4 (0,362) ; k = 4 a été retenu pour la lisibilité métier, et c&#39;est indiqué comme limite.</li>
+<li><strong>Backtest sans fuite de données</strong> : les segments ne reposent que sur les données antérieures au 1er juin 2011, puis sont comparés au comportement réel du 1er juin au 9 décembre 2011.</li>
+<li><strong>Cohortes</strong> par mois du premier achat ; la rétention est la part de la cohorte active le mois n (non cumulative), mois complets uniquement.</li>
+</ul>
+<h2>Résultats</h2>
+<ul>
+<li><strong>Concentration</strong> : 10 % des clients font 63,9 % du CA, 20 % en font 77,2 %, et la moitié la moins active seulement 6,5 %.</li>
+<li><strong>Champions</strong> (1 008 clients, 17,2 %) : 65,0 % du CA. Les « Perdus » représentent 23,4 % des clients pour 2,2 % du CA.</li>
+<li><strong>Test sur données futures</strong> : taux de rachat entre juin et décembre 2011 de 93 % pour les Champions, 75 % Loyaux, 63 % Prometteurs, 51 % Nouveaux, 43 % À surveiller, 44 % À risque, 41 % Endormis et 20 % Perdus. Les Champions assurent 68 % du CA de la période suivante.</li>
+<li><strong>Rétention</strong> : en moyenne 21 % d&#39;une cohorte est active le mois suivant le premier achat, 22 % au mois 3 et 20 % au mois 12. La cohorte de décembre 2009 est nettement plus fidèle (38 % au mois 12).</li>
+<li><strong>Clusters K-Means</strong> très stables (ARI ≥ 0,999 sur quatre graines) et qui ne recoupent que partiellement les segments RFM (ARI 0,47) : les deux méthodes ne disent pas exactement la même chose.</li>
+</ul>
+<h2>Recommandations</h2>
+<ol>
+<li><strong>Protéger les Champions</strong> : suivi commercial dédié et alerte quand l&#39;un d&#39;eux dépasse son rythme habituel de recommande. 7 % d&#39;entre eux n&#39;ont pas racheté sur la période test.</li>
+<li><strong>Réactiver les « À risque (gros clients) »</strong> : 247 clients, 1,1 M£ de CA historique, dont 44 % ont pourtant racheté. L&#39;appel direct est justifié.</li>
+<li><strong>Convertir le deuxième achat</strong> : plus d&#39;un client sur quatre n&#39;achète qu&#39;une fois. Une offre ciblée entre le premier et le deuxième achat est le levier le plus accessible.</li>
+<li><strong>Ne pas investir sur les « Perdus »</strong> : 20 % de rachat, 2 % du CA futur. Un e-mail automatique à coût marginal suffit.</li>
+<li><strong>Mesurer avant de généraliser</strong> : ce sont des priorités de ciblage, pas des effets démontrés. Un test contrôlé doit les valider (voir le projet d&#39;A/B testing).</li>
+</ol>
+<h2>Limites</h2>
+<ul>
+<li>La valeur est le <strong>chiffre d&#39;affaires, pas la marge</strong> : aucun coût n&#39;est disponible.</li>
+<li>Clientèle en partie composée de revendeurs et forte saisonnalité de fin d&#39;année : les règles de récence dépendent de la date de référence.</li>
+<li>22 % des lignes n&#39;ont pas d&#39;identifiant client (2,57 M£) : les résultats portent sur les clients identifiés.</li>
+<li>Les seuils de segments (quintiles et règles) sont un choix de modélisation, documenté mais arbitraire.</li>
+<li>Deux ans d&#39;historique. Un seul point de coupure a été testé : la stabilité sur d&#39;autres dates n&#39;est pas démontrée, et la hiérarchie des segments n&#39;est pas parfaitement monotone (Nouveaux 51 % contre À surveiller 43 %).</li>
+<li>Ce sont des corrélations observées. Aucune relation causale n&#39;est affirmée.</li>
+</ul>
+<h2>Référence</h2>
+<p>Chen, D. (2012). <em>Online Retail II</em> [Jeu de données]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5CG6D">https://doi.org/10.24432/C5CG6D</a></p>
+15:["$","div",null,{"className":"prose-project mt-12","dangerouslySetInnerHTML":{"__html":"$24"}}]
+16:["$","section",null,{"className":"mt-14","aria-label":"Visualisations","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Visualisations"}],["$","div",null,{"className":"space-y-10","children":[["$","figure","/projects/01-customer-rfm/01_concentration_ca.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/01_concentration_ca.png","alt":"Part cumulée du CA selon la part des clients : 20 % des clients font 77 % du CA","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Un CA très concentré : 10 % des clients font 63,9 % du CA, la moitié la moins active seulement 6,5 %."}]]}],["$","figure","/projects/01-customer-rfm/03_backtest_segments.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/03_backtest_segments.png","alt":"Taux de rachat par segment RFM sur la période de test","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Validation sur données futures : segments calculés avant le 1er juin 2011, comportement observé jusqu'au 9 décembre 2011."}]]}],["$","figure","/projects/01-customer-rfm/04_cohortes_retention.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/04_cohortes_retention.png","alt":"Carte de chaleur de la rétention par cohorte selon le mois du premier achat","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Environ 1 client sur 5 est actif un mois donné après son premier achat (non cumulatif)."}]]}],["$","figure","/projects/01-customer-rfm/05_clusters_kmeans.png",{"children":[["$","img",null,{"src":"/projects/01-customer-rfm/05_clusters_kmeans.png","alt":"Clusters K-Means, part des clients et du CA","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"K-Means (k = 4) confirme qu'un petit cœur porte l'activité : 19 % des clients, 72 % du CA."}]]}]]}]]}]
+17:["$","section",null,{"className":"mt-14","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Téléchargements"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li","/downloads/01-customer-rfm/synthese_executive.md",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/synthese_executive.md","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Synthèse exécutive (Markdown)"}]}],["$","li","/downloads/01-customer-rfm/segments_rfm.csv",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/segments_rfm.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Table des segments (CSV)"}]}],["$","li","/downloads/01-customer-rfm/backtest_segments.csv",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/backtest_segments.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Backtest sur données futures (CSV)"}]}],["$","li","/downloads/01-customer-rfm/journal_nettoyage.csv",{"children":["$","a",null,{"href":"/downloads/01-customer-rfm/journal_nettoyage.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Journal de nettoyage (CSV)"}]}]]}]]}]
+18:["$","section",null,{"className":"mt-14 border-t border-line pt-8","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Code source"}],["$","p",null,{"className":"text-sm text-muted","children":"Dépôt GitHub : lien bientôt disponible"}]]}]
+19:["$","script","script-0",{"src":"/_next/static/chunks/3skwap09639q7.js","async":true}]
+1a:["$","$L25",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+22:true
+9:300
+26:null
+9:C
+b:"$undefined"
+7:"$undefined"
+21:"$undefined"
+1b:"$undefined"

@@ -1,0 +1,8 @@
+regle;lignes_retirees;pct_lignes;impact_montant_gbp;commentaire
+0. Jeu brut;0;0.0;0.0;1067371 lignes, 53628 factures
+1. Chevauchement des feuilles;22523;2.11;377488.0;1088 factures dans les 2 feuilles, dont 1088 avec le même nombre de lignes : version de la 2e feuille retirée
+2. Doublons exacts (même facture);11814;1.11;54780.0;"Hypothèse : double saisie ; impact testé dans sensibilite_doublons.json"
+3. Sans identifiant client;235151;22.03;2565542.0;Conservées à part (CA global) mais exclues de l'analyse client
+4. Codes non produits;3662;0.34;-68623.0;POST, DOT, M, D, C2, S, BANK CHARGES, ADJUST, AMAZONFEE, gift_*...
+5. Annulations (factures C...);17586;1.65;-709953.0;"Isolées dans retours.parquet ; non comptées comme achats"
+6. Quantité ou prix <= 0 (hors annulations);60;0.01;0.0;Ajustements de stock, articles offerts, pertes

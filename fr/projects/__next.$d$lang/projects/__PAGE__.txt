@@ -1,0 +1,197 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+b:"/_next/static/chunks/1kit82--uos3l.js"
+c:"/_next/static/chunks/2rjtgwdah3i3q.js"
+d:I[51414,["$b","$c"],"default"]
+13:"ViewportBoundary"
+14:I[97367,["$4"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$4"],"$15"]
+17:"$Sreact.suspense"
+8:X
+8:C
+9:X
+e:T1633,<h2>Problématique métier</h2>
+<p>Un détaillant britannique de cadeaux et d&#39;articles de maison vend en grande partie à des revendeurs. La direction commerciale veut savoir quels clients portent le chiffre d&#39;affaires, comment les segmenter pour décider qui contacter, relancer ou laisser de côté, si les segments sont <strong>fiables dans le temps</strong>, et combien de clients reviennent après un premier achat.</p>
+<h2>Données et audit qualité</h2>
+<p>Transactions réelles de décembre 2009 à décembre 2011 : 1 067 371 lignes, 53 628 factures, 5 942 clients identifiés, 43 pays. Le fichier brut n&#39;est pas redistribué ici ; un script le télécharge à la source.</p>
+<p>Chaque règle de nettoyage est journalisée avec le nombre de lignes retirées et son impact en livres :</p>
+<table>
+<thead>
+<tr>
+<th>Règle</th>
+<th>Lignes retirées</th>
+<th>Impact</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Chevauchement des deux feuilles Excel (1 088 factures en double)</td>
+<td>22 523</td>
+<td>377 488 £</td>
+</tr>
+<tr>
+<td>Doublons exacts dans une facture</td>
+<td>11 814</td>
+<td>54 780 £ (0,3 % du CA)</td>
+</tr>
+<tr>
+<td>Sans identifiant client (conservées à part, exclues de l&#39;analyse client)</td>
+<td>235 151</td>
+<td>2 565 542 £</td>
+</tr>
+<tr>
+<td>Codes non produits (port, ajustements, frais bancaires)</td>
+<td>3 662</td>
+<td>-68 623 £</td>
+</tr>
+<tr>
+<td>Annulations (isolées pour le taux de retour)</td>
+<td>17 586</td>
+<td>-709 953 £</td>
+</tr>
+<tr>
+<td>Quantité ou prix ≤ 0</td>
+<td>60</td>
+<td>0 £</td>
+</tr>
+</tbody></table>
+<p>Base d&#39;analyse : <strong>776 575 lignes, 36 594 factures, 5 852 clients, 17,07 M£ de CA</strong>.</p>
+<h2>Méthode</h2>
+<ul>
+<li><strong>RFM</strong> : récence (jours depuis le dernier achat au 10/12/2011), fréquence (factures distinctes), montant. Notes de 1 à 5 par quintiles, puis huit segments par règles explicites.</li>
+<li><strong>K-Means</strong> sur R, F et M passés en logarithme et standardisés. Le silhouette est meilleur à k = 2 (0,435) qu&#39;à k = 4 (0,362) ; k = 4 a été retenu pour la lisibilité métier, et c&#39;est indiqué comme limite.</li>
+<li><strong>Backtest sans fuite de données</strong> : les segments ne reposent que sur les données antérieures au 1er juin 2011, puis sont comparés au comportement réel du 1er juin au 9 décembre 2011.</li>
+<li><strong>Cohortes</strong> par mois du premier achat ; la rétention est la part de la cohorte active le mois n (non cumulative), mois complets uniquement.</li>
+</ul>
+<h2>Résultats</h2>
+<ul>
+<li><strong>Concentration</strong> : 10 % des clients font 63,9 % du CA, 20 % en font 77,2 %, et la moitié la moins active seulement 6,5 %.</li>
+<li><strong>Champions</strong> (1 008 clients, 17,2 %) : 65,0 % du CA. Les « Perdus » représentent 23,4 % des clients pour 2,2 % du CA.</li>
+<li><strong>Test sur données futures</strong> : taux de rachat entre juin et décembre 2011 de 93 % pour les Champions, 75 % Loyaux, 63 % Prometteurs, 51 % Nouveaux, 43 % À surveiller, 44 % À risque, 41 % Endormis et 20 % Perdus. Les Champions assurent 68 % du CA de la période suivante.</li>
+<li><strong>Rétention</strong> : en moyenne 21 % d&#39;une cohorte est active le mois suivant le premier achat, 22 % au mois 3 et 20 % au mois 12. La cohorte de décembre 2009 est nettement plus fidèle (38 % au mois 12).</li>
+<li><strong>Clusters K-Means</strong> très stables (ARI ≥ 0,999 sur quatre graines) et qui ne recoupent que partiellement les segments RFM (ARI 0,47) : les deux méthodes ne disent pas exactement la même chose.</li>
+</ul>
+<h2>Recommandations</h2>
+<ol>
+<li><strong>Protéger les Champions</strong> : suivi commercial dédié et alerte quand l&#39;un d&#39;eux dépasse son rythme habituel de recommande. 7 % d&#39;entre eux n&#39;ont pas racheté sur la période test.</li>
+<li><strong>Réactiver les « À risque (gros clients) »</strong> : 247 clients, 1,1 M£ de CA historique, dont 44 % ont pourtant racheté. L&#39;appel direct est justifié.</li>
+<li><strong>Convertir le deuxième achat</strong> : plus d&#39;un client sur quatre n&#39;achète qu&#39;une fois. Une offre ciblée entre le premier et le deuxième achat est le levier le plus accessible.</li>
+<li><strong>Ne pas investir sur les « Perdus »</strong> : 20 % de rachat, 2 % du CA futur. Un e-mail automatique à coût marginal suffit.</li>
+<li><strong>Mesurer avant de généraliser</strong> : ce sont des priorités de ciblage, pas des effets démontrés. Un test contrôlé doit les valider (voir le projet d&#39;A/B testing).</li>
+</ol>
+<h2>Limites</h2>
+<ul>
+<li>La valeur est le <strong>chiffre d&#39;affaires, pas la marge</strong> : aucun coût n&#39;est disponible.</li>
+<li>Clientèle en partie composée de revendeurs et forte saisonnalité de fin d&#39;année : les règles de récence dépendent de la date de référence.</li>
+<li>22 % des lignes n&#39;ont pas d&#39;identifiant client (2,57 M£) : les résultats portent sur les clients identifiés.</li>
+<li>Les seuils de segments (quintiles et règles) sont un choix de modélisation, documenté mais arbitraire.</li>
+<li>Deux ans d&#39;historique. Un seul point de coupure a été testé : la stabilité sur d&#39;autres dates n&#39;est pas démontrée, et la hiérarchie des segments n&#39;est pas parfaitement monotone (Nouveaux 51 % contre À surveiller 43 %).</li>
+<li>Ce sont des corrélations observées. Aucune relation causale n&#39;est affirmée.</li>
+</ul>
+<h2>Référence</h2>
+<p>Chen, D. (2012). <em>Online Retail II</em> [Jeu de données]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5CG6D">https://doi.org/10.24432/C5CG6D</a></p>
+f:T1ca2,<h2>Problème métier</h2>
+<p>Un opérateur télécom perd des clients et ne peut pas tous les appeler. Quels clients risquent le plus de partir dans les trois prochains mois, qu&#39;est-ce qui les distingue des autres, et combien peut-on en atteindre en ne contactant que le cinquième le plus à risque ?</p>
+<h2>Données et audit qualité</h2>
+<p>Données réelles d&#39;un opérateur télécom iranien : <strong>3 150 clients, 13 variables, aucune valeur manquante</strong>. Les variables d&#39;usage agrègent les neuf premiers mois ; l&#39;étiquette de churn est l&#39;état du client au douzième mois, ce qui laisse volontairement trois mois d&#39;écart. 495 clients sont partis (15,7 %) : les classes sont déséquilibrées et l&#39;exactitude (accuracy) n&#39;est pas utilisée.</p>
+<p>Décisions d&#39;audit, toutes documentées dans le dépôt :</p>
+<ul>
+<li><strong>300 lignes strictement identiques</strong>, sans identifiant client. Ce peuvent être des clients distincts à faible activité : elles sont conservées, mais des lignes identiques ne sont jamais réparties entre entraînement et test (découpages groupés). Un essai sans elles donne le même tableau (PR-AUC XGBoost 0,978 sur 2 850 lignes).</li>
+<li><strong><code>Age Group</code> est un recodage de <code>Age</code></strong> (cinq valeurs identiques) : supprimée.</li>
+<li><strong><code>Customer Value</code></strong>, calculée par l&#39;opérateur avec une formule inconnue, est expliquée à 94 % par les autres variables : exclue du modèle principal et testée à part.</li>
+<li>7 lignes ont un niveau de facturation de 10 alors que la documentation indique 0 à 9 : conservées et signalées.</li>
+</ul>
+<h2>Méthode</h2>
+<ul>
+<li><strong>Jeu de test isolé</strong> : 20 % des clients (629, dont 98 partis) sont mis de côté avant tout réglage. Le seuil de décision est choisi sur des prédictions hors-échantillon de l&#39;entraînement, jamais sur le test.</li>
+<li><strong>Trois modèles</strong> comparés avec le même protocole : régression logistique (log et standardisation dans le pipeline), Random Forest et XGBoost, plus une référence au taux moyen. Les hyperparamètres sont réglés par validation croisée stratifiée et groupée à 5 plis sur la PR-AUC.</li>
+<li><strong>Métriques adaptées au déséquilibre</strong> : PR-AUC, ROC-AUC, précision, rappel, F1, matrice de confusion, lift par décile. Intervalles à 95 % par bootstrap sur le test.</li>
+<li><strong>Ablations</strong> : avec <code>Customer Value</code> ; sans réclamation ni statut (vue alerte précoce) ; sans doublons.</li>
+</ul>
+<h2>Résultats</h2>
+<table>
+<thead>
+<tr>
+<th>Modèle</th>
+<th>ROC-AUC</th>
+<th>PR-AUC</th>
+<th>Rappel</th>
+<th>Précision</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Référence</td>
+<td>0,500</td>
+<td>0,156</td>
+<td>0</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Régression logistique</td>
+<td>0,945</td>
+<td>0,815</td>
+<td>0,786</td>
+<td>0,588</td>
+</tr>
+<tr>
+<td>Random Forest</td>
+<td>0,990</td>
+<td>0,951</td>
+<td>0,959</td>
+<td>0,847</td>
+</tr>
+<tr>
+<td><strong>XGBoost</strong> (meilleur en validation croisée)</td>
+<td><strong>0,994</strong></td>
+<td><strong>0,971</strong></td>
+<td>0,888</td>
+<td>0,926</td>
+</tr>
+</tbody></table>
+<ul>
+<li>XGBoost repère 87 des 98 clients partis du jeu de test, pour 7 fausses alertes parmi 531 clients restés.</li>
+<li><strong>Les 20 % de clients classés les plus à risque contiennent 98 % des partants</strong> (décile 1 : 98 % partis, décile 2 : 54 %).</li>
+<li><strong>Signaux descriptifs</strong> : le churn est de 83 % chez les 241 clients avec réclamation (10 % sans), 47 % chez les clients inactifs (5 % chez les actifs) et 17 % en prépayé (2 % sous contrat). Parmi les 2 285 clients actifs sans réclamation, 2,9 % sont partis.</li>
+<li><strong>Vue alerte précoce</strong> (sans réclamation ni statut) : XGBoost ROC-AUC 0,979 et PR-AUC 0,894, Random Forest PR-AUC 0,834, régression logistique 0,461.</li>
+<li><strong>Variables les plus importantes</strong> (permutation, jeu de test) : fréquence d&#39;appels, réclamation, échecs d&#39;appel, ancienneté.</li>
+</ul>
+<h2>Pourquoi je ne prends pas ces scores au pied de la lettre</h2>
+<p>Des scores aussi élevés sont inhabituels en churn : j&#39;ai cherché à les casser plutôt qu&#39;à les célébrer.</p>
+<ul>
+<li>Avec des <strong>étiquettes mélangées</strong>, le même pipeline retombe à 0,509 de ROC-AUC et 0,173 de PR-AUC (prévalence 0,156) : le pipeline lui-même ne fuit pas.</li>
+<li>Un <strong>arbre de décision de profondeur 3</strong> atteint déjà 0,927 de ROC-AUC (0,717 de PR-AUC) avec des règles simples sur le statut, la réclamation, l&#39;ancienneté et l&#39;usage. Le signal est fort et simple, pas caché dans du bruit.</li>
+<li><strong>Rien ne prouve que l&#39;étiquette soit indépendante des variables</strong> comme le demanderait une vraie prédiction. Le statut inactif et l&#39;absence d&#39;appels sont proches de la définition du départ, et le jeu ne fournit ni identifiant ni dates pour vérifier un découpage dans le temps. Le constat solide est « sur ce jeu, avec un découpage propre, ces modèles séparent bien les partants », pas « cette performance sera atteinte en production ».</li>
+</ul>
+<h2>Recommandations</h2>
+<ol>
+<li><strong>Classer toute la base chaque semaine</strong> et commencer par les 20 % les plus à risque : le jeu de test montre qu&#39;ils contiennent presque tous les partants. Le seuil doit se fixer selon le coût d&#39;une offre de rétention et le revenu perdu, absents de ce jeu.</li>
+<li><strong>Traiter la réclamation comme une alerte urgente</strong> : 83 % des clients avec réclamation sont partis. La résoudre vite est une hypothèse à tester, pas un remède démontré.</li>
+<li><strong>Utiliser le modèle d&#39;alerte précoce</strong> (sans réclamation ni statut) pour les clients qui n&#39;ont pas encore montré de signal. Moins précis, il agit plus tôt.</li>
+<li><strong>Mesurer l&#39;effet avant de généraliser</strong> : contacter au hasard la moitié des clients à risque, garder l&#39;autre moitié comme témoin, puis comparer le churn. Le modèle prédit qui part, pas qui une campagne retiendrait (voir le projet A/B testing).</li>
+</ol>
+<h2>Limites</h2>
+<ul>
+<li>Un seul opérateur, un pays, une période, 3 150 clients et 98 positifs dans le test : les intervalles sont assez larges pour ne pas sur-interpréter l&#39;écart entre XGBoost et Random Forest (intervalle de PR-AUC XGBoost 0,948–0,989).</li>
+<li><strong>Un seul découpage entraînement/test</strong>, avec réglage par validation croisée. La variabilité selon d&#39;autres découpages n&#39;a pas été mesurée.</li>
+<li>Pas d&#39;identifiant client ni de dates : pas de validation dans le temps, et les doublons ne se distinguent pas de clients différents.</li>
+<li>Aucune donnée de coût, de revenu ou de marge : la valeur économique d&#39;une action n&#39;est pas estimée.</li>
+<li>L&#39;importance des variables décrit le modèle, pas des causes. Une variable qui prédit le départ n&#39;est pas forcément un levier pour l&#39;opérateur.</li>
+</ul>
+<h2>Référence</h2>
+<p>Iranian Churn [jeu de données]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5JW3Z">https://doi.org/10.24432/C5JW3Z</a></p>
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","div",null,{"className":"mx-auto max-w-page px-4 py-16 sm:px-6 sm:py-20","children":[["$","h1",null,{"className":"text-3xl font-semibold tracking-tight sm:text-4xl","children":"Projets"}],["$","p",null,{"className":"mb-10 mt-4 max-w-2xl text-muted","children":"Chaque projet s'appuie sur un jeu de données documenté, un pipeline vérifiable et des résultats traçables jusqu'au code. Le type de données et l'avancement sont toujours indiqués."}],["$","$Ld",null,{"projects":[{"slug":"01-customer-rfm","title":"Customer Analytics & segmentation RFM","order":1,"category":"marketing","status":"published","dataType":"real","summary":"Quels clients portent réellement le chiffre d'affaires, et les segments tiennent-ils dans le temps ? Segmentation RFM, K-Means et test sur données futures, sur 1 million de transactions réelles.","tags":["RFM","Segmentation","Rétention","Cohortes","K-Means"],"tools":["Python","pandas","scikit-learn","matplotlib","Parquet"],"source":{"name":"Online Retail II — D. Chen (2012), UCI Machine Learning Repository","url":"https://archive.ics.uci.edu/dataset/502/online+retail+ii","license":"CC BY 4.0 (vérifiée sur la page du jeu de données)"},"repo":"","metrics":[{"value":"5 852","label":"clients analysés (1 067 371 lignes brutes)"},{"value":"65 %","label":"du CA portés par les 17 % de clients « Champions »"},{"value":"93 % vs 20 %","label":"taux de rachat, Champions vs Perdus (test sur données futures)"},{"value":"27,6 %","label":"des clients n'ont acheté qu'une fois"}],"figures":[{"src":"/projects/01-customer-rfm/01_concentration_ca.png","alt":"Part cumulée du CA selon la part des clients : 20 % des clients font 77 % du CA","caption":"Un CA très concentré : 10 % des clients font 63,9 % du CA, la moitié la moins active seulement 6,5 %."},{"src":"/projects/01-customer-rfm/03_backtest_segments.png","alt":"Taux de rachat par segment RFM sur la période de test","caption":"Validation sur données futures : segments calculés avant le 1er juin 2011, comportement observé jusqu'au 9 décembre 2011."},{"src":"/projects/01-customer-rfm/04_cohortes_retention.png","alt":"Carte de chaleur de la rétention par cohorte selon le mois du premier achat","caption":"Environ 1 client sur 5 est actif un mois donné après son premier achat (non cumulatif)."},{"src":"/projects/01-customer-rfm/05_clusters_kmeans.png","alt":"Clusters K-Means, part des clients et du CA","caption":"K-Means (k = 4) confirme qu'un petit cœur porte l'activité : 19 % des clients, 72 % du CA."}],"charts":[{"title":"Taux de rachat par segment, juin-décembre 2011 (segments figés au 1er juin 2011)","unit":" %","note":"4 908 clients. Survolez ou sélectionnez une barre pour voir le poids du segment dans le CA de la période suivante.","data":[{"label":"Champions","value":93.2,"detail":"877 clients · 68,0 % du CA de la période suivante"},{"label":"Loyaux","value":74.9,"detail":"601 clients · 10,6 % du CA de la période suivante"},{"label":"Prometteurs","value":63.2,"detail":"470 clients · 4,3 % du CA de la période suivante"},{"label":"Nouveaux","value":51.3,"detail":"349 clients · 6,2 % du CA de la période suivante"},{"label":"À surveiller","value":42.7,"detail":"648 clients · 2,9 % du CA de la période suivante"},{"label":"À risque (gros clients)","value":43.5,"detail":"207 clients · 2,3 % du CA de la période suivante"},{"label":"Endormis","value":40.9,"detail":"636 clients · 3,6 % du CA de la période suivante"},{"label":"Perdus","value":20.3,"detail":"1 120 clients · 2,1 % du CA de la période suivante"}]},{"title":"Part du CA total par segment RFM","unit":" %","note":"Période complète, 5 852 clients. Survolez pour voir le poids du segment dans la base clients.","data":[{"label":"Champions","value":65,"detail":"17,2 % des clients"},{"label":"Loyaux","value":13.4,"detail":"12,5 % des clients"},{"label":"À risque (gros clients)","value":6.5,"detail":"4,2 % des clients"},{"label":"Prometteurs","value":4.8,"detail":"11,6 % des clients"},{"label":"Endormis","value":4.3,"detail":"12,4 % des clients"},{"label":"À surveiller","value":3.1,"detail":"12,6 % des clients"},{"label":"Perdus","value":2.2,"detail":"23,4 % des clients"},{"label":"Nouveaux","value":0.6,"detail":"6,1 % des clients"}]}],"downloads":[{"label":"Synthèse exécutive (Markdown)","href":"/downloads/01-customer-rfm/synthese_executive.md"},{"label":"Table des segments (CSV)","href":"/downloads/01-customer-rfm/segments_rfm.csv"},{"label":"Backtest sur données futures (CSV)","href":"/downloads/01-customer-rfm/backtest_segments.csv"},{"label":"Journal de nettoyage (CSV)","href":"/downloads/01-customer-rfm/journal_nettoyage.csv"}],"html":"$e"},{"slug":"02-churn-prediction","title":"Prédiction du churn client (télécom)","order":2,"category":"ml","status":"published","dataType":"real","summary":"Quels clients d'un opérateur télécom sont sur le point de partir, et qu'est-ce qui le signale ? Régression logistique, Random Forest et XGBoost, testés sur 629 clients jamais vus, avec les contrôles qui empêchent de croire un score trop beau.","tags":["Churn","Classification","Données déséquilibrées","XGBoost","Validation de modèle"],"tools":["Python","scikit-learn","XGBoost","pandas","matplotlib"],"source":{"name":"Iranian Churn Dataset — UCI Machine Learning Repository (DOI 10.24432/C5JW3Z)","url":"https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset","license":"CC BY 4.0 (vérifiée sur la page du jeu de données)"},"repo":"","metrics":[{"value":"3 150","label":"clients d'un opérateur télécom, 15,7 % sont partis"},{"value":"0,994","label":"ROC-AUC de XGBoost sur le jeu de test isolé (intervalle à 95 % : 0,988–0,998)"},{"value":"0,51","label":"ROC-AUC quand les étiquettes sont mélangées : niveau du hasard, pas de fuite dans le pipeline"},{"value":"0,89","label":"PR-AUC de XGBoost sans réclamation ni statut (vue alerte précoce)"}],"figures":[{"src":"/projects/02-churn-prediction/01_signaux_churn.png","alt":"Taux de churn : 83 % avec réclamation contre 10 % sans","caption":"Trois signaux simples séparent les clients qui partent : réclamation, statut inactif, forfait prépayé."},{"src":"/projects/02-churn-prediction/02_roc_pr.png","alt":"Courbes ROC et précision-rappel de trois modèles","caption":"Courbes ROC et précision-rappel sur le jeu de test isolé."},{"src":"/projects/02-churn-prediction/04_importance_variables.png","alt":"Importance par permutation de chaque variable","caption":"Importance par permutation (XGBoost, jeu de test) : fréquence d'appels et réclamation pèsent le plus."},{"src":"/projects/02-churn-prediction/05_ablation.png","alt":"PR-AUC pour trois ensembles de variables","caption":"Sans réclamation ni statut, les arbres tiennent, la régression logistique tombe à 0,46."}],"charts":[{"title":"PR-AUC sur le jeu de test, par modèle (prévalence 15,6 %)","unit":"","note":"629 clients de test, dont 98 partis. Survolez ou ciblez une barre pour le ROC-AUC, le rappel et la précision.","data":[{"label":"XGBoost","value":0.971,"detail":"ROC-AUC 0,994 · rappel 0,888 · précision 0,926"},{"label":"Random Forest","value":0.951,"detail":"ROC-AUC 0,990 · rappel 0,959 · précision 0,847"},{"label":"Régression logistique","value":0.815,"detail":"ROC-AUC 0,945 · rappel 0,786 · précision 0,588"},{"label":"Référence (taux moyen)","value":0.156,"detail":"ROC-AUC 0,500 · ne prédit personne"}]},{"title":"Taux de churn par décile de risque prédit par XGBoost (jeu de test)","unit":" %","note":"63 clients par décile. Les deux déciles les plus à risque contiennent 98 % des clients partis.","data":[{"label":"Décile 1 (risque maximal)","value":98.4,"detail":"62 partis sur 63 · lift 6,3"},{"label":"Décile 2","value":54,"detail":"34 partis sur 63 · lift 3,5"},{"label":"Décile 3","value":1.6,"detail":"1 parti sur 63"},{"label":"Décile 4","value":1.6,"detail":"1 parti sur 63"},{"label":"Déciles 5 à 10","value":0,"detail":"0 parti sur 377"}]}],"downloads":[{"label":"Taux de churn par variable (CSV)","href":"/downloads/02-churn-prediction/churn_par_variable.csv"},{"label":"Gain par décile de risque (CSV)","href":"/downloads/02-churn-prediction/gain_par_decile.csv"},{"label":"Importance par permutation (CSV)","href":"/downloads/02-churn-prediction/importance_permutation.csv"},{"label":"Tous les résultats (JSON)","href":"/downloads/02-churn-prediction/resultats.json"}],"html":"$f"},{"slug":"03-bi-performance","title":"Business Intelligence & pilotage de la performance","order":3,"category":"bi","status":"planned","dataType":"real","summary":"Un modèle en étoile, des mesures DAX et un tableau de bord orienté décision sur une activité commerciale réelle : revenus, pourboires, zones et rythmes horaires.","tags":["Power BI","DAX","Schéma en étoile","KPI"],"tools":["Power BI","DAX","SQL","Python"],"source":{"name":"NYC TLC Trip Record Data (Yellow Taxi, 2024)","url":"https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page","license":"Conditions NYC Open Data (à confirmer avant publication)"},"repo":"","metrics":[],"figures":[],"charts":[],"downloads":[],"html":"<h2>Question métier</h2>\n<p>Comment le service performe-t-il dans le temps, par zone et par moyen de paiement, et où sont les leviers de revenu et de rentabilité ?</p>\n<h2>Jeu de données retenu</h2>\n<p>Données officielles de courses publiées par la New York City Taxi &amp; Limousine Commission (2024), avec la table des zones comme dimension.</p>\n<h2>Approche prévue</h2>\n<p>Modèle en étoile ; KPI et mesures DAX (time intelligence, ratios) ; filtres interactifs ; rentabilité et segmentation par zone et par période ; interprétation écrite de chaque indicateur. Le fichier Power BI sera construit dans Power BI Desktop ; une version web interactive sera publiée en parallèle.</p>\n<h2>Avancement</h2>\n<p>En cours. Aucun résultat n&#39;est publié tant que l&#39;analyse n&#39;est pas terminée et vérifiée.</p>\n"},{"slug":"04-ab-testing","title":"A/B testing & expérimentation statistique","order":4,"category":"analytics","status":"planned","dataType":"real","summary":"Une campagne e-mail a-t-elle vraiment augmenté visites, conversion et dépenses ? Hypothèses, tests, intervalles de confiance, tailles d'effet et règle de décision sur une expérience randomisée.","tags":["A/B testing","Tests d'hypothèses","Taille d'effet"],"tools":["Python","SciPy","statsmodels","pandas"],"source":{"name":"MineThatData E-Mail Analytics and Data Mining Challenge (K. Hillstrom, 2008)","url":"http://www.minethatdata.com/Kevin_Hillstrom_MineThatData_E-MailAnalytics_DataMiningChallenge_2008.03.20.csv","license":"Aucune licence formelle indiquée ; publié publiquement pour analyse. Cité, non redistribué."},"repo":"","metrics":[],"figures":[],"charts":[],"downloads":[],"html":"<h2>Question métier</h2>\n<p>Envoyer un e-mail change-t-il le comportement des clients, quelle version fonctionne, et l&#39;effet est-il assez grand pour compter commercialement ?</p>\n<h2>Jeu de données retenu</h2>\n<p>Une expérience e-mail randomisée menée par un détaillant (trois groupes : e-mail homme, e-mail femme, témoin) avec visite, conversion et dépense. La taille du jeu sera confirmée après téléchargement.</p>\n<h2>Approche prévue</h2>\n<p>Hypothèses et métriques définies avant l&#39;analyse ; contrôle de la randomisation ; tests sur proportions et sur dépenses asymétriques ; intervalles de confiance ; tailles d&#39;effet ; significativité statistique distinguée de l&#39;impact business ; recommandation de décision.</p>\n<h2>Avancement</h2>\n<p>En cours. Aucun résultat n&#39;est publié tant que l&#39;analyse n&#39;est pas terminée et vérifiée.</p>\n"},{"slug":"05-pricing-airbnb-paris","title":"Pricing & optimisation du revenu — locations courte durée à Paris","order":5,"category":"pricing","status":"planned","dataType":"real","summary":"Qu'est-ce qui explique les prix des annonces à Paris, et que pourraient donner différents scénarios tarifaires ? Modèle hédonique et simulation de scénarios, sans prétendre à une élasticité causale.","tags":["Pricing","Modèle hédonique","Scénarios"],"tools":["Python","scikit-learn","pandas","statsmodels"],"source":{"name":"Inside Airbnb — Paris listings","url":"https://insideairbnb.com/get-the-data/","license":"À confirmer sur la page de données Inside Airbnb avant publication"},"repo":"","metrics":[],"figures":[],"charts":[],"downloads":[],"html":"<h2>Question métier</h2>\n<p>Quels attributs expliquent les prix par nuit, comment varient-ils selon le quartier et le type d&#39;annonce, et quels scénarios de revenu sont plausibles ?</p>\n<h2>Jeu de données retenu</h2>\n<p>Données publiques d&#39;annonces collectées sur la plateforme pour Paris. Les prix sont des prix affichés, pas des prix de transaction, et l&#39;occupation est estimée : limites qui seront énoncées dans le rapport.</p>\n<h2>Approche prévue</h2>\n<p>Distributions de prix et segmentation ; régression hédonique et modèle à base d&#39;arbres avec évaluation hors échantillon ; scénarios de revenu à partir d&#39;hypothèses explicites. L&#39;élasticité-prix n&#39;est pas revendiquée, les données étant observationnelles.</p>\n<h2>Avancement</h2>\n<p>En cours. Aucun résultat n&#39;est publié tant que l&#39;analyse n&#39;est pas terminée et vérifiée.</p>\n"},{"slug":"06-product-analytics","title":"Product Analytics & comportement utilisateur","order":6,"category":"analytics","status":"planned","dataType":"real","summary":"Où les utilisateurs décrochent-ils entre la consultation, l'ajout au panier et l'achat, et reviennent-ils ? Funnel, cohortes et points de friction sur des événements réels.","tags":["Funnel","Cohortes","Engagement"],"tools":["Python","pandas","SQL","matplotlib"],"source":{"name":"REES46 eCommerce behavior data (multi-category store, October 2019)","url":"","license":"À confirmer avant publication"},"repo":"","metrics":[],"figures":[],"charts":[],"downloads":[],"html":"<h2>Question métier</h2>\n<p>À quelle étape du parcours perd-on les utilisateurs, quels comportements annoncent un achat, et que doit tester l&#39;équipe produit en premier ?</p>\n<h2>Jeu de données retenu</h2>\n<p>Événements de navigation réels (consultation, panier, achat) d&#39;une boutique en ligne multi-catégories. Le fichier source est volumineux (environ 1,7 Go pour un mois) : l&#39;étude utilisera un échantillon tiré par session, ce qui sera indiqué clairement.</p>\n<h2>Approche prévue</h2>\n<p>Audit des événements ; construction des sessions ; funnel de conversion ; rétention par cohorte ; analyse de l&#39;engagement et des parcours ; points de friction ; recommandations produit.</p>\n<h2>Avancement</h2>\n<p>En cours. Aucun résultat n&#39;est publié tant que l&#39;analyse n&#39;est pas terminée et vérifiée.</p>\n"}],"lang":"fr","t":{"nav":{"about":"À propos","skills":"Compétences","projects":"Projets","experience":"Expérience","education":"Formation","contact":"Contact"},"hero":{"tagline":"Transformer la donnée en décisions business.","subtitle":"Data Analyst | Business Analytics | Data Science | Business Intelligence","approach":"Je pars de la question métier, je travaille sur des données fiables, je construis des analyses qui résistent à la critique et j'en tire des recommandations qu'une équipe peut appliquer.","cta":"Découvrir mes projets","cv":"Télécharger mon CV","cvSoon":"CV bientôt disponible"},"about":{"title":"À propos","paragraphs":["Titulaire d'un Master en Data, Business Analytics et Intelligence Artificielle appliquée à la décision, après une formation en économie et en statistique.","J'ai environ trois ans d'expérience en analyse de données, dans les télécommunications au Bénin puis, plus récemment, dans un environnement produit et IA.","Ma force est la combinaison : la rigueur statistique pour savoir ce que les données peuvent dire (ou non), le raisonnement économique pour poser la bonne question, et assez de technique pour mener l'analyse de bout en bout."],"points":[{"title":"Statistique × Économie","text":"Des questions posées comme des décisions, des réponses vérifiées sur le plan statistique et business."},{"title":"Analytics × Machine Learning","text":"De l'analyse descriptive aux modèles prédictifs, avec une validation rigoureuse."},{"title":"Équipes métier × techniques","text":"À l'aise pour faire le lien entre décideurs et équipes data ou ingénierie."}]},"skills":{"title":"Compétences","note":"Regroupées par domaine. Chaque compétence est illustrée dans un projet ou peut être détaillée en entretien.","groups":[{"name":"Programmation & Data","items":["Python","SQL","R"]},{"name":"Data Science & Machine Learning","items":["Scikit-learn","Classification","Régression","Clustering","XGBoost"]},{"name":"Business Intelligence","items":["Power BI","Excel","Data visualisation"]},{"name":"Business & Marketing Analytics","items":["RFM","Segmentation","KPI","Pricing","Customer analytics","CRM analytics"]},{"name":"Analyse statistique","items":["Tests d'hypothèses","A/B testing","Modélisation statistique"]},{"name":"IA & aide à la décision","items":["IA appliquée à l'analyse","Aide à la décision"]}]},"projects":{"title":"Projets","intro":"Chaque projet s'appuie sur un jeu de données documenté, un pipeline vérifiable et des résultats traçables jusqu'au code. Le type de données et l'avancement sont toujours indiqués.","all":"Tous","seeAll":"Voir tous les projets","back":"Tous les projets","none":"Aucun projet dans cette catégorie pour l'instant.","status":{"published":"Publié","planned":"En cours"},"dataType":{"real":"Données réelles","synthetic":"Données synthétiques","simulated":"Données simulées"},"sections":{"keyFigures":"Chiffres clés","source":"Source des données","license":"Licence","tools":"Outils","charts":"Vue interactive","figures":"Visualisations","downloads":"Téléchargements","code":"Code source","codeSoon":"Dépôt GitHub : lien bientôt disponible","codeOpen":"Voir le code sur GitHub","inProgress":"Ce projet est en cours. Aucun résultat n'est publié tant que l'analyse n'est pas terminée et vérifiée."},"categories":{"analytics":"Data Analytics","ml":"Data Science & Machine Learning","bi":"Business Intelligence","marketing":"Marketing & Customer Analytics","pricing":"Business Analytics & Pricing","ai":"Intelligence Artificielle"}},"experience":{"title":"Expérience","todo":"Modèle à compléter","todoText":"Ajoutez ici 3 à 4 missions factuelles : contexte, outils, résultat mesurable. Modifier src/content/profile.ts."},"education":{"title":"Formation","certifications":"Certifications","noCert":"Ajoutez vos diplômes et certifications dans src/content/profile.ts. Ne listez que ce que vous détenez.","todo":"À compléter"},"contact":{"title":"Contact","text":"Ouvert aux postes de Data Analyst, Business Analyst, Data Scientist, BI, Marketing/Product/Pricing Analyst et consultant Data & Analytics en France.","email":"M'écrire un e-mail","linkedin":"LinkedIn","github":"GitHub"},"footer":"Portfolio réalisé avec Next.js. Les jeux de données appartiennent à leurs auteurs et sont cités dans chaque projet.","meta":{"description":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."},"langSwitch":"English"}}]]}],["$L10"],"$L11"]}],"p":"$@12","v":null,"s":"$9"}}]]
+2:[["children",{"s":"projects","h":64,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":[]},"h":131120,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Projets | Hilfran Adjibi"}],["$","meta","1",{"name":"description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}],["$","link","2",{"rel":"canonical","href":"https://todo-your-domain.example/fr/projects/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://todo-your-domain.example/en/projects/"}],["$","link","4",{"rel":"alternate","hrefLang":"fr","href":"https://todo-your-domain.example/fr/projects/"}],["$","meta","5",{"property":"og:title","content":"Hilfran Adjibi | Transformer la donnée en décisions business."}],["$","meta","6",{"property":"og:description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}],["$","meta","7",{"property":"og:locale","content":"fr_FR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Hilfran Adjibi | Transformer la donnée en décisions business."}],["$","meta","11",{"name":"twitter:description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@18","v":null,"s":"$9"}},"u":"$@19","b":"HJyVenyhgKt8tbOCPQKjD"}
+1a:I[97367,["$4"],"OutletBoundary"]
+10:["$","script","script-0",{"src":"/_next/static/chunks/2rjtgwdah3i3q.js","async":true}]
+11:["$","$L1a",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]
+19:true
+9:300
+1b:null
+9:C
+7:"$undefined"
+18:"$undefined"
+12:"$undefined"

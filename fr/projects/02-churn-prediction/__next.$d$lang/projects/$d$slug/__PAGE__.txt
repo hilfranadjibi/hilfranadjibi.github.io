@@ -1,0 +1,127 @@
+3:"$Sreact.fragment"
+4:"/_next/static/chunks/12zzghlqdi8c5.js"
+5:I[39756,["$4"],"default"]
+6:I[37457,["$4"],"default"]
+d:"/_next/static/chunks/1kit82--uos3l.js"
+e:"/_next/static/chunks/3skwap09639q7.js"
+f:I[22016,["$d","$e"],""]
+19:"ViewportBoundary"
+1a:I[97367,["$4"],"$19"]
+1b:"MetadataBoundary"
+1c:I[97367,["$4"],"$1b"]
+1d:"$Sreact.suspense"
+8:X
+8:C
+9:X
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$3","c",{"children":[["$","article",null,{"className":"mx-auto max-w-4xl px-4 py-12 sm:px-6 sm:py-16","children":[["$","$Lf",null,{"href":"/fr/projects/","className":"focus-ring text-sm text-muted hover:text-ink","children":["← ","Tous les projets"]}],["$","p",null,{"className":"mt-8 text-xs font-medium uppercase tracking-wide text-accent","children":"Data Science & Machine Learning"}],["$","h1",null,{"className":"mt-3 text-3xl font-semibold leading-tight tracking-tight sm:text-4xl","children":"Prédiction du churn client (télécom)"}],["$","p",null,{"className":"mt-5 text-lg leading-relaxed text-ink/80","children":"Quels clients d'un opérateur télécom sont sur le point de partir, et qu'est-ce qui le signale ? Régression logistique, Random Forest et XGBoost, testés sur 629 clients jamais vus, avec les contrôles qui empêchent de croire un score trop beau."}],["$","div",null,{"className":"mt-5 flex flex-wrap gap-2 text-xs","children":[["$","span",null,{"className":"rounded-full px-2.5 py-1 font-medium bg-accent/10 text-accent","children":"Publié"}],["$","span",null,{"className":"rounded-full border border-line px-2.5 py-1 text-muted","children":"Données réelles"}]]}],["$","section",null,{"aria-label":"Chiffres clés","className":"mt-10 grid grid-cols-2 gap-4 sm:grid-cols-4","children":[["$","div","clients d'un opérateur télécom, 15,7 % sont partis",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"3 150"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"clients d'un opérateur télécom, 15,7 % sont partis"}]]}],["$","div","ROC-AUC de XGBoost sur le jeu de test isolé (intervalle à 95 % : 0,988–0,998)",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"0,994"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"ROC-AUC de XGBoost sur le jeu de test isolé (intervalle à 95 % : 0,988–0,998)"}]]}],["$","div","ROC-AUC quand les étiquettes sont mélangées : niveau du hasard, pas de fuite dans le pipeline",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"0,51"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"ROC-AUC quand les étiquettes sont mélangées : niveau du hasard, pas de fuite dans le pipeline"}]]}],["$","div","PR-AUC de XGBoost sans réclamation ni statut (vue alerte précoce)",{"className":"rounded-lg border border-line bg-paper p-4","children":[["$","p",null,{"className":"text-2xl font-semibold tracking-tight","children":"0,89"}],["$","p",null,{"className":"mt-1 text-xs leading-snug text-muted","children":"PR-AUC de XGBoost sans réclamation ni statut (vue alerte précoce)"}]]}]]}],["$","section",null,{"className":"mt-10 grid gap-8 rounded-lg bg-soft p-6 sm:grid-cols-2","children":[["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Source des données"}],["$","p",null,{"className":"text-sm","children":["$","a",null,{"href":"https://archive.ics.uci.edu/dataset/563/iranian+churn+dataset","target":"_blank","rel":"noopener noreferrer","className":"font-medium text-accent underline underline-offset-4","children":"Iranian Churn Dataset — UCI Machine Learning Repository (DOI 10.24432/C5JW3Z)"}]}],["$","p",null,{"className":"mt-2 text-sm text-muted","children":["Licence"," : ","CC BY 4.0 (vérifiée sur la page du jeu de données)"]}]]}],"$L10"]}],false,"$L11","$L12","$L13","$L14","$L15"]}],["$L16"],"$L17"]}],"p":"$@18","v":null,"s":"$9"}}]]
+a:[["children",{"s":{"n":"slug","t":"d","k":"02-churn-prediction","s":[]},"h":131168,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$8","s":"$9"},"c":"$Qc"}]]
+2:[["children",{"s":"projects","h":262208,"d":{"r":["$","$3","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+1:[["children",{"s":{"n":"lang","t":"d","k":"fr","s":[]},"h":393264,"c":"$Q2"}]]
+0:{"t":{"t":{"s":"","h":262224,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L1a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Prédiction du churn client (télécom) | Hilfran Adjibi"}],["$","meta","1",{"name":"description","content":"Quels clients d'un opérateur télécom sont sur le point de partir, et qu'est-ce qui le signale ? Régression logistique, Random Forest et XGBoost, testés sur 629 clients jamais vus, avec les contrôles qui empêchent de croire un score trop beau."}],["$","link","2",{"rel":"canonical","href":"https://todo-your-domain.example/fr/projects/02-churn-prediction/"}],["$","link","3",{"rel":"alternate","hrefLang":"en","href":"https://todo-your-domain.example/en/projects/02-churn-prediction/"}],["$","link","4",{"rel":"alternate","hrefLang":"fr","href":"https://todo-your-domain.example/fr/projects/02-churn-prediction/"}],["$","meta","5",{"property":"og:title","content":"Hilfran Adjibi | Transformer la donnée en décisions business."}],["$","meta","6",{"property":"og:description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}],["$","meta","7",{"property":"og:locale","content":"fr_FR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Hilfran Adjibi | Transformer la donnée en décisions business."}],["$","meta","11",{"name":"twitter:description","content":"Portfolio de Data Analyst : projets de business analytics, data science et BI sur des jeux de données documentés, avec code reproductible."}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1e","v":null,"s":"$9"}},"u":"$@1f","b":"HJyVenyhgKt8tbOCPQKjD"}
+20:I[93561,["$d","$e"],"default"]
+22:I[97367,["$4"],"OutletBoundary"]
+10:["$","div",null,{"children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Outils"}],["$","ul",null,{"className":"flex flex-wrap gap-2","children":[["$","li","Python",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"Python"}],["$","li","scikit-learn",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"scikit-learn"}],["$","li","XGBoost",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"XGBoost"}],["$","li","pandas",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"pandas"}],["$","li","matplotlib",{"className":"rounded-full border border-line bg-paper px-3 py-1 text-xs","children":"matplotlib"}]]}]]}]
+11:["$","section",null,{"className":"mt-12","aria-label":"Vue interactive","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Vue interactive"}],["$","div",null,{"className":"space-y-6","children":[["$","$L20","PR-AUC sur le jeu de test, par modèle (prévalence 15,6 %)",{"title":"PR-AUC sur le jeu de test, par modèle (prévalence 15,6 %)","unit":"","note":"629 clients de test, dont 98 partis. Survolez ou ciblez une barre pour le ROC-AUC, le rappel et la précision.","data":[{"label":"XGBoost","value":0.971,"detail":"ROC-AUC 0,994 · rappel 0,888 · précision 0,926"},{"label":"Random Forest","value":0.951,"detail":"ROC-AUC 0,990 · rappel 0,959 · précision 0,847"},{"label":"Régression logistique","value":0.815,"detail":"ROC-AUC 0,945 · rappel 0,786 · précision 0,588"},{"label":"Référence (taux moyen)","value":0.156,"detail":"ROC-AUC 0,500 · ne prédit personne"}]}],["$","$L20","Taux de churn par décile de risque prédit par XGBoost (jeu de test)",{"title":"Taux de churn par décile de risque prédit par XGBoost (jeu de test)","unit":" %","note":"63 clients par décile. Les deux déciles les plus à risque contiennent 98 % des clients partis.","data":[{"label":"Décile 1 (risque maximal)","value":98.4,"detail":"62 partis sur 63 · lift 6,3"},{"label":"Décile 2","value":54,"detail":"34 partis sur 63 · lift 3,5"},{"label":"Décile 3","value":1.6,"detail":"1 parti sur 63"},{"label":"Décile 4","value":1.6,"detail":"1 parti sur 63"},{"label":"Déciles 5 à 10","value":0,"detail":"0 parti sur 377"}]}]]}]]}]
+21:T1ca2,<h2>Problème métier</h2>
+<p>Un opérateur télécom perd des clients et ne peut pas tous les appeler. Quels clients risquent le plus de partir dans les trois prochains mois, qu&#39;est-ce qui les distingue des autres, et combien peut-on en atteindre en ne contactant que le cinquième le plus à risque ?</p>
+<h2>Données et audit qualité</h2>
+<p>Données réelles d&#39;un opérateur télécom iranien : <strong>3 150 clients, 13 variables, aucune valeur manquante</strong>. Les variables d&#39;usage agrègent les neuf premiers mois ; l&#39;étiquette de churn est l&#39;état du client au douzième mois, ce qui laisse volontairement trois mois d&#39;écart. 495 clients sont partis (15,7 %) : les classes sont déséquilibrées et l&#39;exactitude (accuracy) n&#39;est pas utilisée.</p>
+<p>Décisions d&#39;audit, toutes documentées dans le dépôt :</p>
+<ul>
+<li><strong>300 lignes strictement identiques</strong>, sans identifiant client. Ce peuvent être des clients distincts à faible activité : elles sont conservées, mais des lignes identiques ne sont jamais réparties entre entraînement et test (découpages groupés). Un essai sans elles donne le même tableau (PR-AUC XGBoost 0,978 sur 2 850 lignes).</li>
+<li><strong><code>Age Group</code> est un recodage de <code>Age</code></strong> (cinq valeurs identiques) : supprimée.</li>
+<li><strong><code>Customer Value</code></strong>, calculée par l&#39;opérateur avec une formule inconnue, est expliquée à 94 % par les autres variables : exclue du modèle principal et testée à part.</li>
+<li>7 lignes ont un niveau de facturation de 10 alors que la documentation indique 0 à 9 : conservées et signalées.</li>
+</ul>
+<h2>Méthode</h2>
+<ul>
+<li><strong>Jeu de test isolé</strong> : 20 % des clients (629, dont 98 partis) sont mis de côté avant tout réglage. Le seuil de décision est choisi sur des prédictions hors-échantillon de l&#39;entraînement, jamais sur le test.</li>
+<li><strong>Trois modèles</strong> comparés avec le même protocole : régression logistique (log et standardisation dans le pipeline), Random Forest et XGBoost, plus une référence au taux moyen. Les hyperparamètres sont réglés par validation croisée stratifiée et groupée à 5 plis sur la PR-AUC.</li>
+<li><strong>Métriques adaptées au déséquilibre</strong> : PR-AUC, ROC-AUC, précision, rappel, F1, matrice de confusion, lift par décile. Intervalles à 95 % par bootstrap sur le test.</li>
+<li><strong>Ablations</strong> : avec <code>Customer Value</code> ; sans réclamation ni statut (vue alerte précoce) ; sans doublons.</li>
+</ul>
+<h2>Résultats</h2>
+<table>
+<thead>
+<tr>
+<th>Modèle</th>
+<th>ROC-AUC</th>
+<th>PR-AUC</th>
+<th>Rappel</th>
+<th>Précision</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Référence</td>
+<td>0,500</td>
+<td>0,156</td>
+<td>0</td>
+<td>–</td>
+</tr>
+<tr>
+<td>Régression logistique</td>
+<td>0,945</td>
+<td>0,815</td>
+<td>0,786</td>
+<td>0,588</td>
+</tr>
+<tr>
+<td>Random Forest</td>
+<td>0,990</td>
+<td>0,951</td>
+<td>0,959</td>
+<td>0,847</td>
+</tr>
+<tr>
+<td><strong>XGBoost</strong> (meilleur en validation croisée)</td>
+<td><strong>0,994</strong></td>
+<td><strong>0,971</strong></td>
+<td>0,888</td>
+<td>0,926</td>
+</tr>
+</tbody></table>
+<ul>
+<li>XGBoost repère 87 des 98 clients partis du jeu de test, pour 7 fausses alertes parmi 531 clients restés.</li>
+<li><strong>Les 20 % de clients classés les plus à risque contiennent 98 % des partants</strong> (décile 1 : 98 % partis, décile 2 : 54 %).</li>
+<li><strong>Signaux descriptifs</strong> : le churn est de 83 % chez les 241 clients avec réclamation (10 % sans), 47 % chez les clients inactifs (5 % chez les actifs) et 17 % en prépayé (2 % sous contrat). Parmi les 2 285 clients actifs sans réclamation, 2,9 % sont partis.</li>
+<li><strong>Vue alerte précoce</strong> (sans réclamation ni statut) : XGBoost ROC-AUC 0,979 et PR-AUC 0,894, Random Forest PR-AUC 0,834, régression logistique 0,461.</li>
+<li><strong>Variables les plus importantes</strong> (permutation, jeu de test) : fréquence d&#39;appels, réclamation, échecs d&#39;appel, ancienneté.</li>
+</ul>
+<h2>Pourquoi je ne prends pas ces scores au pied de la lettre</h2>
+<p>Des scores aussi élevés sont inhabituels en churn : j&#39;ai cherché à les casser plutôt qu&#39;à les célébrer.</p>
+<ul>
+<li>Avec des <strong>étiquettes mélangées</strong>, le même pipeline retombe à 0,509 de ROC-AUC et 0,173 de PR-AUC (prévalence 0,156) : le pipeline lui-même ne fuit pas.</li>
+<li>Un <strong>arbre de décision de profondeur 3</strong> atteint déjà 0,927 de ROC-AUC (0,717 de PR-AUC) avec des règles simples sur le statut, la réclamation, l&#39;ancienneté et l&#39;usage. Le signal est fort et simple, pas caché dans du bruit.</li>
+<li><strong>Rien ne prouve que l&#39;étiquette soit indépendante des variables</strong> comme le demanderait une vraie prédiction. Le statut inactif et l&#39;absence d&#39;appels sont proches de la définition du départ, et le jeu ne fournit ni identifiant ni dates pour vérifier un découpage dans le temps. Le constat solide est « sur ce jeu, avec un découpage propre, ces modèles séparent bien les partants », pas « cette performance sera atteinte en production ».</li>
+</ul>
+<h2>Recommandations</h2>
+<ol>
+<li><strong>Classer toute la base chaque semaine</strong> et commencer par les 20 % les plus à risque : le jeu de test montre qu&#39;ils contiennent presque tous les partants. Le seuil doit se fixer selon le coût d&#39;une offre de rétention et le revenu perdu, absents de ce jeu.</li>
+<li><strong>Traiter la réclamation comme une alerte urgente</strong> : 83 % des clients avec réclamation sont partis. La résoudre vite est une hypothèse à tester, pas un remède démontré.</li>
+<li><strong>Utiliser le modèle d&#39;alerte précoce</strong> (sans réclamation ni statut) pour les clients qui n&#39;ont pas encore montré de signal. Moins précis, il agit plus tôt.</li>
+<li><strong>Mesurer l&#39;effet avant de généraliser</strong> : contacter au hasard la moitié des clients à risque, garder l&#39;autre moitié comme témoin, puis comparer le churn. Le modèle prédit qui part, pas qui une campagne retiendrait (voir le projet A/B testing).</li>
+</ol>
+<h2>Limites</h2>
+<ul>
+<li>Un seul opérateur, un pays, une période, 3 150 clients et 98 positifs dans le test : les intervalles sont assez larges pour ne pas sur-interpréter l&#39;écart entre XGBoost et Random Forest (intervalle de PR-AUC XGBoost 0,948–0,989).</li>
+<li><strong>Un seul découpage entraînement/test</strong>, avec réglage par validation croisée. La variabilité selon d&#39;autres découpages n&#39;a pas été mesurée.</li>
+<li>Pas d&#39;identifiant client ni de dates : pas de validation dans le temps, et les doublons ne se distinguent pas de clients différents.</li>
+<li>Aucune donnée de coût, de revenu ou de marge : la valeur économique d&#39;une action n&#39;est pas estimée.</li>
+<li>L&#39;importance des variables décrit le modèle, pas des causes. Une variable qui prédit le départ n&#39;est pas forcément un levier pour l&#39;opérateur.</li>
+</ul>
+<h2>Référence</h2>
+<p>Iranian Churn [jeu de données]. UCI Machine Learning Repository. <a href="https://doi.org/10.24432/C5JW3Z">https://doi.org/10.24432/C5JW3Z</a></p>
+12:["$","div",null,{"className":"prose-project mt-12","dangerouslySetInnerHTML":{"__html":"$21"}}]
+13:["$","section",null,{"className":"mt-14","aria-label":"Visualisations","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Visualisations"}],["$","div",null,{"className":"space-y-10","children":[["$","figure","/projects/02-churn-prediction/01_signaux_churn.png",{"children":[["$","img",null,{"src":"/projects/02-churn-prediction/01_signaux_churn.png","alt":"Taux de churn : 83 % avec réclamation contre 10 % sans","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Trois signaux simples séparent les clients qui partent : réclamation, statut inactif, forfait prépayé."}]]}],["$","figure","/projects/02-churn-prediction/02_roc_pr.png",{"children":[["$","img",null,{"src":"/projects/02-churn-prediction/02_roc_pr.png","alt":"Courbes ROC et précision-rappel de trois modèles","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Courbes ROC et précision-rappel sur le jeu de test isolé."}]]}],["$","figure","/projects/02-churn-prediction/04_importance_variables.png",{"children":[["$","img",null,{"src":"/projects/02-churn-prediction/04_importance_variables.png","alt":"Importance par permutation de chaque variable","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Importance par permutation (XGBoost, jeu de test) : fréquence d'appels et réclamation pèsent le plus."}]]}],["$","figure","/projects/02-churn-prediction/05_ablation.png",{"children":[["$","img",null,{"src":"/projects/02-churn-prediction/05_ablation.png","alt":"PR-AUC pour trois ensembles de variables","loading":"lazy","className":"w-full rounded-lg border border-line"}],["$","figcaption",null,{"className":"mt-2 text-sm text-muted","children":"Sans réclamation ni statut, les arbres tiennent, la régression logistique tombe à 0,46."}]]}]]}]]}]
+14:["$","section",null,{"className":"mt-14","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Téléchargements"}],["$","ul",null,{"className":"space-y-2 text-sm","children":[["$","li","/downloads/02-churn-prediction/churn_par_variable.csv",{"children":["$","a",null,{"href":"/downloads/02-churn-prediction/churn_par_variable.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Taux de churn par variable (CSV)"}]}],["$","li","/downloads/02-churn-prediction/gain_par_decile.csv",{"children":["$","a",null,{"href":"/downloads/02-churn-prediction/gain_par_decile.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Gain par décile de risque (CSV)"}]}],["$","li","/downloads/02-churn-prediction/importance_permutation.csv",{"children":["$","a",null,{"href":"/downloads/02-churn-prediction/importance_permutation.csv","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Importance par permutation (CSV)"}]}],["$","li","/downloads/02-churn-prediction/resultats.json",{"children":["$","a",null,{"href":"/downloads/02-churn-prediction/resultats.json","download":true,"className":"focus-ring text-accent underline underline-offset-4","children":"Tous les résultats (JSON)"}]}]]}]]}]
+15:["$","section",null,{"className":"mt-14 border-t border-line pt-8","children":[["$","h2",null,{"className":"mb-3 text-sm font-semibold uppercase tracking-wide text-muted","children":"Code source"}],["$","p",null,{"className":"text-sm text-muted","children":"Dépôt GitHub : lien bientôt disponible"}]]}]
+16:["$","script","script-0",{"src":"/_next/static/chunks/3skwap09639q7.js","async":true}]
+17:["$","$L22",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@23"}]}]
+1f:true
+9:300
+23:null
+9:C
+b:"$undefined"
+7:"$undefined"
+1e:"$undefined"
+18:"$undefined"

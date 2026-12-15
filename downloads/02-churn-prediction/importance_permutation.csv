@@ -1,0 +1,12 @@
+variable;baisse_pr_auc;ecart_type
+frequency_of_use;0.198;0.0209
+complains;0.1792;0.035
+call_failures;0.1057;0.0154
+subscription_length;0.0859;0.0173
+seconds_of_use;0.0665;0.0112
+status_inactive;0.0613;0.0112
+age;0.0517;0.008
+distinct_called_numbers;0.0338;0.0067
+frequency_of_sms;0.0292;0.0077
+charge_amount;0.002;0.0018
+tariff_contract;-0.0006;0.0001

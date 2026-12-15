@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://TODO-your-domain.example/sitemap.xml
