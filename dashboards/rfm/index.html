@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tableau de bord RFM | Hilfran Adjibi</title>
+<style>
+:root{--navy:#14213D;--teal:#2A9D8F;--rust:#C8553D;--paper:#F7F7F4;--grey:#8B93A7;--line:#dcdfe6}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Arial,sans-serif;background:var(--paper);color:var(--navy)}
+.wrap{max-width:1100px;margin:0 auto;padding:20px 16px 48px}
+header h1{font-size:1.5rem;margin:.2rem 0}header p{margin:.2rem 0;color:#4a5570}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:16px 0}
+label{font-size:.8rem;font-weight:600;display:flex;flex-direction:column;gap:4px}
+select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy)}
+button{cursor:pointer}button:focus-visible,select:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.kpi{background:#fff;border-radius:14px;padding:14px 16px;border:1px solid var(--line)}
+.kpi b{display:block;font-size:1.3rem;white-space:nowrap}.kpi span{font-size:.8rem;color:#4a5570}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+@media(max-width:800px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:14px;padding:16px;border:1px solid var(--line)}
+.card h2{font-size:1rem;margin:0 0 4px}.card p.s{font-size:.8rem;color:#4a5570;margin:0 0 10px}
+.row{display:grid;grid-template-columns:150px 1fr 92px;gap:8px;align-items:center;font-size:.82rem;margin:5px 0;cursor:pointer;border:0;background:none;text-align:left;width:100%;padding:2px;border-radius:6px}
+.row[aria-pressed=true]{background:#e6f3f1}.row:hover{background:#eef2f6}
+.t{height:14px;background:#e5e8ef;border-radius:6px;overflow:hidden;position:relative}.t i{display:block;height:100%;border-radius:6px}
+.v{text-align:right;font-weight:700;white-space:nowrap}
+.legend{display:flex;gap:14px;font-size:.78rem;margin:2px 0 8px}.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;background:var(--c)}
+svg text{font-size:11px;fill:#4a5570}
+.note{font-size:.78rem;color:#4a5570;margin-top:20px;line-height:1.5}
+.focusinfo{font-size:.82rem;margin-top:6px;min-height:1.2em;color:var(--navy)}
+</style></head><body><div class="wrap">
+<header><h1 id="h1"></h1><p id="sub"></p></header>
+<div class="bar">
+ <label><span id="lseg"></span><select id="fseg"></select></label>
+ <label><span id="lpays"></span><select id="fpays"></select></label>
+ <button id="reset"></button>
+ <button id="lang" aria-label="Language">EN</button>
+</div>
+<section class="kpis" id="kpis" aria-live="polite"></section>
+<div class="grid">
+ <div class="card" style="grid-column:1/-1"><h2 id="t1"></h2><p class="s" id="s1"></p><div id="line"></div><div class="focusinfo" id="finfo"></div></div>
+ <div class="card"><h2 id="t2"></h2><p class="s" id="s2"></p><div class="legend"><span style="--c:var(--grey)" id="lg1"></span><span style="--c:var(--teal)" id="lg2"></span></div><div id="segs"></div></div>
+ <div class="card"><h2 id="t3"></h2><p class="s" id="s3"></p><div id="tab"></div></div>
+</div>
+<p class="note" id="note"></p>
+</div>
+<script>
+const T={fr:{h1:"Tableau de bord clients : segmentation RFM",sub:"Online Retail II (e-commerçant britannique, 2009-2011), données réelles. 5 852 clients identifiés.",
+lseg:"Segment",lpays:"Pays du client",all:"Tous",allp:"Tous les pays",reset:"Réinitialiser",
+k:["Chiffre d'affaires","Clients","Factures","Panier moyen","Clients à 1 seul achat","Part du CA total"],
+t1:"Chiffre d'affaires mensuel",s1:"Livres sterling. Le pic de fin d'année est saisonnier. Décembre 2011 est incomplet (données jusqu'au 9 décembre).",
+t2:"Poids de chaque segment",s2:"Cliquez sur un segment pour filtrer tout le tableau de bord.",lg1:"% des clients",lg2:"% du CA",
+t3:"Détail par segment",s3:"Sur la sélection en cours (filtre pays appliqué).",cols:["Segment","Clients","CA (£)","Panier moy. (£)"],
+note:"Limites : chiffre d'affaires et non marge ; nombreux revendeurs ; données 2009-2011 ; 235 151 lignes sans identifiant client exclues. Ce tableau de bord est la version web du modèle Power BI (mêmes mesures). Source : D. Chen (2012), UCI Machine Learning Repository, CC BY 4.0.",
+mois:"mois",pic:"Mois"},
+en:{h1:"Customer dashboard: RFM segmentation",sub:"Online Retail II (UK online retailer, 2009-2011), real data. 5,852 identified customers.",
+lseg:"Segment",lpays:"Customer country",all:"All",allp:"All countries",reset:"Reset",
+k:["Revenue","Customers","Invoices","Average basket","One-time buyers","Share of total revenue"],
+t1:"Monthly revenue",s1:"Pounds sterling. The year-end peak is seasonal. December 2011 is incomplete (data ends on 9 December).",
+t2:"Weight of each segment",s2:"Click a segment to filter the whole dashboard.",lg1:"% of customers",lg2:"% of revenue",
+t3:"Segment detail",s3:"On the current selection (country filter applied).",cols:["Segment","Customers","Revenue (£)","Avg basket (£)"],
+note:"Limits: revenue, not margin; many resellers; 2009-2011 data; 235,151 lines without a customer ID excluded. This dashboard is the web version of the Power BI model (same measures). Source: D. Chen (2012), UCI Machine Learning Repository, CC BY 4.0.",
+mois:"month",pic:"Month"}};
+const SEG={fr:{"Champions":"Champions","Loyaux":"Loyaux","Prometteurs":"Prometteurs","Nouveaux":"Nouveaux","À surveiller":"À surveiller","À risque (gros clients)":"À risque (gros clients)","Endormis":"Endormis","Perdus":"Perdus"},
+en:{"Champions":"Champions","Loyaux":"Loyal","Prometteurs":"Promising","Nouveaux":"New","À surveiller":"Needs attention","À risque (gros clients)":"At risk (big spenders)","Endormis":"Dormant","Perdus":"Lost"}};
+let D,L=(new URLSearchParams(location.search).get("lang")||((navigator.language||"fr").startsWith("en")?"en":"fr"));
+const $=id=>document.getElementById(id);
+const nf=(n,d=0)=>n.toLocaleString(L==="fr"?"fr-FR":"en-GB",{maximumFractionDigits:d,minimumFractionDigits:d});
+let st={seg:"",pays:""};
+fetch("data.json").then(r=>r.json()).then(j=>{D=j;init();render()});
+function init(){$("lang").onclick=()=>{L=L==="fr"?"en":"fr";labels();render()};
+$("fseg").onchange=e=>{st.seg=e.target.value;render()};$("fpays").onchange=e=>{st.pays=e.target.value;render()};
+$("reset").onclick=()=>{st={seg:"",pays:""};$("fseg").value="";$("fpays").value="";render()};labels()}
+function labels(){document.documentElement.lang=L;const t=T[L];$("lang").textContent=L==="fr"?"EN":"FR";
+["h1","sub","t1","s1","t2","s2","t3","s3","lg1","lg2","note"].forEach(k=>$(k).textContent=t[k]);$("lseg").textContent=t.lseg;$("lpays").textContent=t.lpays;$("reset").textContent=t.reset;
+document.title=t.h1+" | Hilfran Adjibi";
+$("fseg").innerHTML='<option value="">'+t.all+'</option>'+D.segments.map(s=>`<option value="${s}">${SEG[L][s]}</option>`).join("");
+$("fpays").innerHTML='<option value="">'+t.allp+'</option>'+D.pays.map(p=>`<option>${p}</option>`).join("");
+$("fseg").value=st.seg;$("fpays").value=st.pays}
+const keep=(s,p,useSeg=true)=>(!useSeg||!st.seg||s===st.seg)&&(!st.pays||p===st.pays);
+function agg(useSeg=true){const v=D.ventes.filter(r=>keep(r[1],r[2],useSeg)),c=D.clients.filter(r=>keep(r[0],r[1],useSeg));
+return{ca:v.reduce((a,r)=>a+r[3],0),fac:v.reduce((a,r)=>a+r[4],0),cli:c.reduce((a,r)=>a+r[2],0),un:c.reduce((a,r)=>a+r[3],0),v,c}}
+function render(){const t=T[L],a=agg(true),tot=agg(false);
+const k=[nf(a.ca)+" £",nf(a.cli),nf(a.fac),nf(a.fac?a.ca/a.fac:0,0)+" £",nf(a.cli?a.un/a.cli*100:0,1)+" %",nf(tot.ca?a.ca/tot.ca*100:0,1)+" %"];
+$("kpis").innerHTML=t.k.map((l,i)=>`<div class="kpi"><b>${k[i]}</b><span>${l}</span></div>`).join("");
+// courbe
+const byM={};a.v.forEach(r=>byM[r[0]]=(byM[r[0]]||0)+r[3]);const ms=D.mois,vals=ms.map(m=>byM[m]||0),mx=Math.max(1,...vals);
+const W=1000,H=210,pl=44,pb=26,pt=10,x=i=>pl+i*(W-pl-10)/(ms.length-1),y=v=>H-pb-(v/mx)*(H-pb-pt);
+let g="";for(let i=0;i<=4;i++){const v=mx*i/4,yy=y(v);g+=`<line x1="${pl}" x2="${W-10}" y1="${yy}" y2="${yy}" stroke="#e5e8ef"/><text x="${pl-6}" y="${yy+4}" text-anchor="end">${nf(v/1000)}k</text>`}
+ms.forEach((m,i)=>{if(i%3===0&&i<ms.length-2)g+=`<text x="${x(i)}" y="${H-8}" text-anchor="${i===ms.length-1?"end":"middle"}">${m}</text>`});
+g+=`<polyline fill="none" stroke="#2A9D8F" stroke-width="2.5" points="${vals.map((v,i)=>x(i)+","+y(v)).join(" ")}"/>`;
+g+=vals.map((v,i)=>`<circle cx="${x(i)}" cy="${y(v)}" r="9" fill="transparent" tabindex="0" data-i="${i}"><title>${ms[i]} : ${nf(v)} £</title></circle>`).join("");
+$("line").innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="${t.t1}">${g}</svg>`;
+$("line").querySelectorAll("circle").forEach(c=>{const f=()=>{const i=+c.dataset.i;$("finfo").textContent=`${t.pic} ${ms[i]} : ${nf(vals[i])} £`};c.onmouseenter=f;c.onfocus=f});
+// segments
+const allc=agg(false);const totCli=D.clients.filter(r=>keep(r[0],r[1],false)).reduce((s,r)=>s+r[2],0),totCa=allc.ca;
+$("segs").innerHTML=D.segments.map(s=>{const c=D.clients.filter(r=>r[0]===s&&keep(r[0],r[1],false)).reduce((q,r)=>q+r[2],0),ca=D.ventes.filter(r=>r[1]===s&&keep(r[1],r[2],false)).reduce((q,r)=>q+r[3],0);
+const pc=totCli?c/totCli*100:0,pa=totCa?ca/totCa*100:0;
+return `<button class="row" aria-pressed="${st.seg===s}" data-s="${s}"><span>${SEG[L][s]}</span><span><div class="t"><i style="width:${pc}%;background:var(--grey)"></i></div><div class="t" style="margin-top:3px"><i style="width:${pa}%;background:var(--teal)"></i></div></span><span class="v">${nf(pc,0)}% / ${nf(pa,0)}%</span></button>`}).join("");
+$("segs").querySelectorAll("button").forEach(b=>b.onclick=()=>{st.seg=st.seg===b.dataset.s?"":b.dataset.s;$("fseg").value=st.seg;render()});
+// tableau
+const rows=D.segments.filter(s=>!st.seg||s===st.seg).map(s=>{const v=D.ventes.filter(r=>r[1]===s&&keep(r[1],r[2],false)),c=D.clients.filter(r=>r[0]===s&&keep(r[0],r[1],false));
+const ca=v.reduce((q,r)=>q+r[3],0),fa=v.reduce((q,r)=>q+r[4],0),cl=c.reduce((q,r)=>q+r[2],0);return [SEG[L][s],cl,ca,fa?ca/fa:0]});
+$("tab").innerHTML=`<table style="width:100%;border-collapse:collapse;font-size:.82rem"><thead><tr>${t.cols.map((h,i)=>`<th style="text-align:${i?"right":"left"};padding:4px;border-bottom:1px solid var(--line)">${h}</th>`).join("")}</tr></thead><tbody>${rows.map(r=>`<tr><td style="padding:4px">${r[0]}</td><td style="text-align:right">${nf(r[1])}</td><td style="text-align:right">${nf(r[2])}</td><td style="text-align:right">${nf(r[3])}</td></tr>`).join("")}</tbody></table>`}
+</script></body></html>
