@@ -28,7 +28,15 @@ CA mois précédent = CALCULATE ( [CA], DATEADD ( dim_date[date_jour], -1, MONTH
 Évolution mensuelle = DIVIDE ( [CA] - [CA mois précédent], [CA mois précédent] )
 ```
 
-## Contrôles exécutés dans Power BI (requête DAX, 29/12/2026)
+## Mesures d'affichage et colonnes ajoutées pour le rapport
+```dax
+-- Texte, pour afficher les nombres complets dans les cartes (la carte abrège sinon : 17M)
+CA affiché = FORMAT ( [CA], "#,0" ) & " £"
+Clients affichés = FORMAT ( [Nb clients], "#,0" )
+Factures affichées = FORMAT ( [Nb factures], "#,0" )
+Clients 1 achat affichés = FORMAT ( [Clients 1 achat], "#,0" )
+-- Colonnes calculées : dim_clients[Tranche commandes] (1, 2, 3 à 4, 5 à 9, 10 et plus) et dim_date[Tri mois] = annee * 100 + mois_num (tri chronologique des mois)
+``` dans Power BI (requête DAX, 29/12/2026)
 | Mesure | Valeur obtenue | Attendu |
 |---|---|---|
 | CA | 17 068 016,12 £ | environ 17 068 016 £ |
